@@ -10,13 +10,11 @@
 ## bs:Brawler
 * rdfs:label : xsd:string
 * rdfs:comment : xsd:string
-* bs:hasClass : bs:BrawlerClass
+* bs:hasBrawlerClass : bs:BrawlerClass
 * bs:hasRarity : bs:BrawlerRarity
 * bs:health : xsd:integer
 * bs:movementSpeed : xsd:string
 * bs:hasAbility : bs:Ability
-* bs:hasBuffie : bs:Buffie
-* bs:recommendedFor : bs:GameMode
 
 ## bs:BrawlerRarity (individuals)
 1) bs:StartingBrawler
@@ -28,12 +26,12 @@
 7) bs:Ultra
 
 ## bs:BrawlerClass (individuals)
-1) bs:Tanks
-2) bs:Assasins
+1) bs:Tank
+2) bs:Assassin
 3) bs:Support
-4) bs:Controllers
-5) bs:DamageDealers
-6) bs:Marksmen
+4) bs:Controller
+5) bs:DamageDealer
+6) bs:Marksman
 7) bs:Artillery
 
 ## bs:Effect
@@ -42,11 +40,13 @@
 * bs:healingFromDamage : xsd:float
 * bs:stunDuration : xsd:float
 
-... fill out later
+... fill out later, probably effect will be parent-class for subclasses of 
+specific effects, not class containing attributes
 
 ## bs:Ability
 * rdfs:label : xsd:string
 * rdfs:comment : xsd:string
+* bs:hasEffect : bs:Effect
 
 Subclasses:
 1) bs:Attack
@@ -56,12 +56,10 @@ Subclasses:
 5) bs:Hypercharge
 
 ### bs:Attack (subclass of bs:Ability)
-* bs:hasEffect : bs:Effect
 * bs:range : xsd:string
 * bs:reloadSpeed : xsd:string
 
 ### bs:Super (subclass of bs:Ability)
-* bs:hasEffect : bs:Effect
 * bs:range : xsd:string
 
 ### bs:Gadget (subclass of bs:Ability)
@@ -70,13 +68,8 @@ Subclasses:
 ### bs:StarPower (subclass of bs:Ability)
 
 ### bs:Hypercharge (subclass of bs:Ability)
-* bs:superBuff : xsd:string
-* bs:speedBuff : xsd:float
-* bs:damageBuff : xsd:float
-* bs:shieldBuff : xsd:float
 
-## bs:Buffie
-* rdfs:comment : xsd:string
+## bs:Buffie (subclass of bs:Ability)
 
 Subclasses:
 1) bs:GadgetBuffie
