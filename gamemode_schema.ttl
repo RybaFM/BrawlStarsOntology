@@ -1,0 +1,265 @@
+@prefix bs:   <http://fmfi.uniba.sk/brawlstars#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<http://fmfi.uniba.sk/brawlstars/gamemodes_tbox> a owl:Ontology ;
+    rdfs:label "Brawl Stars Game Modes Schema"@en ;
+    rdfs:comment "TBox defining Game Modes"@en .
+
+# Gamemodes 
+
+bs:GameMode a owl:Class .
+
+bs:ShowdownMode a owl:Class ; # Individual mode as soloSD 2x2 knockout to be add + thier 'goals'
+    rdfs:subClassOf bs:GameMode .
+bs:GemGrabMode a owl:Class ;
+    rdfs:subClassOf bs:GameMode .
+bs:BrawlBallMode a owl:Class ;
+    rdfs:subClassOf bs:GameMode .
+bs:HeistMode a owl:Class ;
+    rdfs:subClassOf bs:GameMode .
+bs:KnockoutMode a owl:Class ;
+    rdfs:subClassOf bs:GameMode .
+bs:BrawlHockeyMode a owl:Class ;
+    rdfs:subClassOf bs:GameMode .
+bs:DuelsMode a owl:Class ;
+    rdfs:subClassOf bs:GameMode .
+bs:BasketBrawlMode a owl:Class ;
+    rdfs:subClassOf bs:GameMode .
+bs:BrawlArenaMode a owl:Class ;
+    rdfs:subClassOf bs:GameMode .
+
+#####
+bs:EventMode a owl:Class ; # Some temporary events, class will pontially store some modes. To be specified.
+    rdfs:subClassOf bs:GameMode .
+
+# Those temporaty events
+bs:RoboRumbleMode a owl:Class ;
+    rdfs:subClassOf bs:EventMode .
+
+bs:BossFightMode a owl:Class ;
+    rdfs:subClassOf bs:EventMode .
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:RoboRumbleMode
+        bs:BigGameMode
+    ) .
+####
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:ShowdownMode
+        bs:GemGrabMode
+        bs:BrawlBallMode
+        bs:HeistMode
+        bs:KnockoutMode
+        bs:BrawlHockeyMode
+        bs:DuelsMode
+        bs:BasketBrawlMode
+        bs:BrawlArenaMode
+        bs:EventMode
+    ) .
+
+bs:hasMode a owl:ObjectProperty ;
+    rdfs:domain bs:Map ;
+    rdfs:range bs:GameMode .
+
+# GamoModes maps
+
+bs:Map a owl:Class .
+
+bs:ShowdownMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:ShowdownMode ]
+        )
+    ] .
+
+bs:GemGrabMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:GemGrabMode ]
+        )
+    ] .
+
+bs:BrawlBallMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:BrawlBallMode ]
+        )
+    ] .
+
+bs:HeistMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:HeistMode ]
+        )
+    ] .
+
+bs:KnockoutMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:KnockoutMode ]
+        )
+    ] .
+
+bs:BrawlHockeyMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:BrawlHockeyMode ]
+        )
+    ] .
+
+bs:DuelsMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:DuelsMode ]
+        )
+    ] .
+
+bs:BasketBrawlMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:BasketBrawlMode ]
+        )
+    ] .
+
+bs:BrawlArenaMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:BrawlArenaMode ]
+        )
+    ] .
+
+bs:EventMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:EventMode ]
+        )
+    ] .
+
+
+##### Correcponding map for event modes
+bs:RoboRumbleMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:RoboRumbleMode ]
+        )
+    ] .
+
+bs:BossFightMap a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:Map
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasMode ;
+              owl:someValuesFrom bs:BossFightMode ]
+        )
+    ] .
+###
+
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:ShowdownMap
+        bs:GemGrabMap
+        bs:BrawlBallMap
+        bs:HeistMap
+        bs:KnockoutMap
+        bs:BrawlHockeyMap
+        bs:DuelsMap
+        bs:BasketBrawlMap
+        bs:BrawlArenaMap
+        bs:EventMap
+        #
+        bs:RoboRumbleMap
+        bs:BossFightMap
+    ) .
+
+bs:hasMap a owl:ObjectProperty ;
+    owl:inverseOf bs:hasMode ;
+    rdfs:domain bs:GameMode ;
+    rdfs:range bs:Map .
+
+# Team modes
+
+bs:hasTeamSize a owl:DatatypeProperty , owl:FunctionalProperty ; # <- some that there wont be several hasTeamSize across one mode
+                                                                 # ( need to think whether it will break individual gamemodes logic )
+    rdfs:domain bs:GameMode ;
+    rdfs:range xsd:integer .
+
+bs:SoloMode a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            bs:GameMode
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasTeamSize ;
+              owl:hasValue "1"^^xsd:integer; ]
+        )
+    ]; 
+    owl:disjointWith bs:TeamMode .
+
+
+bs:TeamMode a owl:Class;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf(
+            bs:GameMode
+            [ a owl:Restriction ;
+              owl:onProperty bs:hasTeamSize ;
+              owl:someValuesFrom [
+                  a rdfs:Datatype ;
+                  owl:onDatatype xsd:integer ;
+                  owl:withRestrictions ( [ xsd:minInclusive "2"^^xsd:integer ] ) ]
+              ]
+        )
+    ] .
