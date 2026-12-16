@@ -1,0 +1,30 @@
+id,label,comment,brawlerClass,rarity,health,movementSpeed
+Shelly,Shelly,The starting brawler. Shotgun spread that hits hard up close; her Super blasts enemies back and breaks walls.,DamageDealer,StartingBrawler,7800,Fast
+Colt,Colt,Long-range gunslinger who fires a straight line of bullets. High damage if you aim well; his Super breaks walls.,DamageDealer,Rare,6200,Normal
+Bull,Bull,Tough tank with a close-range shotgun. His Super is a long charge that breaks walls.,Tank,Rare,10000,Fast
+Brock,Brock,Rocket launcher marksman with long range. His Super rains rockets over an area and breaks walls.,Marksman,Rare,6000,Normal
+ElPrimo,El Primo,Wrestler tank with lots of health and rapid punches. His Super jumps onto enemies from far away.,Tank,Rare,13000,Fast
+Poco,Poco,Musician support whose wide sound waves pass through walls; his Super heals all allies it touches.,Support,Rare,8000,Normal
+Barley,Barley,"Thrower who lobs bottles over walls, leaving burning puddles that deny an area.",Artillery,Rare,5400,Normal
+Jessie,Jessie,Her energy orb bounces between enemies; her Super builds a turret that shoots automatically.,Controller,SuperRare,6600,Normal
+Penny,Penny,Her bag of coins splashes damage behind the target; her Super is a cannon that lobs bombs over walls.,Controller,SuperRare,7000,Normal
+Dynamike,Dynamike,Miner who throws dynamite over walls. His Super is a big barrel bomb that breaks walls.,Artillery,SuperRare,6000,Fast
+Tick,Tick,Low-health robot who throws mines that split apart; his Super is a self-guided exploding head.,Artillery,SuperRare,4800,Normal
+Darryl,Darryl,"Barrel robot with two shotguns. His Super rolls him into enemies, knocking them back.",Tank,SuperRare,11000,Fast
+Piper,Piper,Sniper whose shots deal more damage the farther they travel. Her Super jumps away and drops bombs.,Marksman,Epic,5600,Normal
+Bea,Bea,Marksman whose shot gets supercharged after a hit; her Super fires bees that slow enemies.,Marksman,Epic,5600,Normal
+Frank,Frank,"Huge tank with a slow, wide hammer swing. His Super stuns everyone it hits and breaks walls.",Tank,Epic,13600,Fast
+Pam,Pam,Support with lots of health and a spray of scrap; her Super places a turret that heals allies.,Support,Epic,10000,Normal
+Edgar,Edgar,Close-range fighter who heals himself with every hit. His Super jumps him onto enemies.,Assassin,Epic,7400,Very Fast
+Emz,Emz,Controller with a wide hair-spray cloud that hits harder at longer range; her Super slows and damages around her.,Controller,Epic,7800,Normal
+Mortis,Mortis,Fast assassin who dashes with every attack; his Super steals health from enemies it hits.,Assassin,Mythic,8000,Very Fast
+Byron,Byron,Support marksman whose darts poison enemies and heal allies; his Super is a big healing or damaging grenade.,Support,Mythic,5200,Normal
+Gene,Gene,His Super is a magic hand that grabs an enemy and pulls them to him.,Controller,Mythic,7600,Normal
+Max,Max,Very fast support whose Super makes the whole team faster.,Support,Mythic,7000,Very Fast
+Sprout,Sprout,Robot thrower whose seeds bounce off walls; his Super grows a temporary wall.,Artillery,Mythic,6400,Normal
+Fang,Fang,Kung-fu assassin. His Super kicks from enemy to enemy in a chain.,Assassin,Mythic,9600,Fast
+Tara,Tara,Her Super is a black hole that pulls enemies together.,DamageDealer,Mythic,6600,Normal
+Spike,Spike,Cactus whose grenade splits into spikes; his Super slows enemies inside a spiky area.,DamageDealer,Legendary,6000,Normal
+Crow,Crow,Throws poisoned daggers; poison reduces enemy healing. His Super is a long jump.,Assassin,Legendary,5600,Very Fast
+Leon,Leon,Stealthy assassin; his Super makes him invisible for a few seconds.,Assassin,Legendary,6600,Very Fast
+Sandy,Sandy,His sand attack pierces enemies; his Super creates a sandstorm that hides allies.,Controller,Legendary,8200,Fast

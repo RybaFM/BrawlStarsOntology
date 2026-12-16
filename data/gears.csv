@@ -1,0 +1,9 @@
+id,type,label,comment,brawlers
+SpeedGear,SuperRareGear,Speed Gear,+15% movement speed in bushes.,All
+HealthGear,SuperRareGear,Health Gear,Faster health regeneration while not taking damage.,All
+DamageGear,SuperRareGear,Damage Gear,+15% damage while below 50% health.,All
+VisionGear,SuperRareGear,Vision Gear,Reveals enemies for 2 seconds after damaging them.,All
+ShieldGear,SuperRareGear,Shield Gear,900 health shield that regenerates while at full health.,All
+GadgetCooldownGear,SuperRareGear,Gadget Cooldown Gear,Gadget cooldown is 15% shorter.,All
+SuperChargeGear,EpicGear,Super Charge Gear,Super charges 10% faster.,Bull;ElPrimo
+PetPowerGear,EpicGear,Pet Power Gear,Pets and turrets are 25% stronger.,Jessie;Penny
