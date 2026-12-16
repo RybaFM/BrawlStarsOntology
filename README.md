@@ -79,7 +79,8 @@ Subclasses:
 4) bs:StarPower
 5) bs:Hypercharge
 6) bs:Buffie
-7) bs:SpecialAbility
+7) bs:Gear
+8) bs:SpecialAbility
 
 ### bs:Attack (subclass of bs:Ability)
 * bs:range : xsd:string (functional, official Brawl Stars naming)
@@ -107,6 +108,19 @@ Subclasses:
 #### bs:StarBuffie (subclass of bs:Buffie)
 
 #### bs:HyperBuffie (subclass of bs:Buffie)
+
+### bs:Gear (subclass of bs:Ability)
+
+Subclasses:
+1) bs:SuperRareGear
+2) bs:EpicGear
+3) bs:MythicGear
+
+#### bs:SuperRareGear (subclass of bs:Gear)
+
+#### bs:EpicGear (subclass of bs:Gear)
+
+#### bs:MythicGear (subclass of bs:Gear)
 
 ### bs:SpecialAbility (subclass of bs:Ability)
 
