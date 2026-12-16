@@ -1,5 +1,10 @@
 # BrawlStarsOntology
 
+## Naming 
+
+### All individuals and classes names follow `PascalCase` (`UpperCamelCase`) convention.
+### All properties and variable names follow `lowerCamelCase` convention.
+
 ## Prefixes:
 * bs: = http://fmfi.uniba.sk/brawlstars# (our classes, properties, and individuals)
 * rdfs: = built-in RDF labels (rdfs:label = Name, rdfs:comment = Description)
@@ -10,10 +15,10 @@
 ## bs:Brawler
 * rdfs:label : xsd:string
 * rdfs:comment : xsd:string
-* bs:hasBrawlerClass : bs:BrawlerClass
-* bs:hasRarity : bs:BrawlerRarity
-* bs:health : xsd:integer
-* bs:movementSpeed : xsd:string
+* bs:hasBrawlerClass : bs:BrawlerClass (functional)
+* bs:hasRarity : bs:BrawlerRarity (functional)
+* bs:health : xsd:integer (functional)
+* bs:movementSpeed : xsd:string (functional, official Brawl Stars naming)
 * bs:hasAbility : bs:Ability
 
 ## bs:BrawlerRarity (individuals)
@@ -35,9 +40,9 @@
 7) bs:Artillery
 
 ## bs:Effect
-* bs:effectAmount : xsd:integer
-* bs:effectPercentage : xsd:float
-* bs:effectDuration : xsd:float
+* bs:effectAmount : xsd:integer (functional)
+* bs:effectPercentage : xsd:float (functional, decimal)
+* bs:effectDuration : xsd:float (functional, in seconds)
 
 Subclasses:
 1) bs:DamageEffect
@@ -56,11 +61,11 @@ Subsubclasses:
 5) bs:LifestealEffect rdfs:subClassOf bs:HealingEffect 
 6) bs:ShieldEffect rdfs:subClassOf bs:BuffEffect 
 7) bs:SuperLoadEffect rdfs:subClassOf bs:BuffEffect `# For example Buzz's circle `
-7) bs:AccelerateEffect rdfs:subClassOf bs:MovementEffect
-8) bs:WallBreakEffect rdfs:subClassOf bs:UtilityEffect 
-9) bs:WaterWalkEffect rdfs:subClassOf bs:MovementEffect
-10) bs:ObstaclePassingEffect rdfs:subClassOf bs:MovementEffect `# For example Shade's super`
-11) bs:LungeEffect rdfs:subClassOf bs:MovementEffect
+8) bs:AccelerateEffect rdfs:subClassOf bs:MovementEffect
+9) bs:WallBreakEffect rdfs:subClassOf bs:UtilityEffect 
+10) bs:WaterWalkEffect rdfs:subClassOf bs:MovementEffect
+11) bs:ObstaclePassingEffect rdfs:subClassOf bs:MovementEffect `# For example Shade's super`
+12) bs:LungeEffect rdfs:subClassOf bs:MovementEffect
 
 ## bs:Ability
 * rdfs:label : xsd:string
@@ -77,14 +82,14 @@ Subclasses:
 7) bs:SpecialAbility
 
 ### bs:Attack (subclass of bs:Ability)
-* bs:range : xsd:string
-* bs:reloadSpeed : xsd:string
+* bs:range : xsd:string (functional, official Brawl Stars naming)
+* bs:reloadSpeed : xsd:string (functional, official Brawl Stars naming)
 
 ### bs:Super (subclass of bs:Ability)
-* bs:range : xsd:string
+* bs:range : xsd:string (functional, official Brawl Stars naming)
 
 ### bs:Gadget (subclass of bs:Ability)
-* bs:cooldown : xsd:integer
+* bs:cooldown : xsd:integer (functional, in seconds)
 
 ### bs:StarPower (subclass of bs:Ability)
 
@@ -111,9 +116,9 @@ Subclasses:
 * rdfs:label : xsd:string
 * rdfs:comment : xsd:string
 * bs:hasObjective : bs:Objective
-* bs:hasGameModeFamily : bs:GameModeFamily
-* bs:teamSize : xsd:integer
-* bs:numberOfTeams : xsd:integer
+* bs:hasGameModeFamily : bs:GameModeFamily (functional)
+* bs:teamSize : xsd:integer (functional)
+* bs:numberOfTeams : xsd:integer (functional)
 
 ## bs:GameModeFamily (individuals)
 1) bs:ShowdownMode
@@ -125,8 +130,9 @@ Subclasses:
 7) bs:DuelsMode
 8) bs:BasketBrawlMode
 9) bs:BrawlArenaMode
+10) bs:HotZoneMode
 
-## bs:EventGameModeFamily (subclass of GameModeFamily, individuals)
+## bs:EventGameModeFamily (subclass of bs:GameModeFamily, individuals)
 1) bs:RoboRumbleMode
 2) bs:BossFightMode
 
@@ -135,5 +141,6 @@ Subclasses:
 2) bs:GoalScoring
 3) bs:Elimination
 4) bs:Occupation
-
-... fill out later
+5) bs:BaseDestruction
+6) bs:BaseDefense
+7) bs:BossDefeat
