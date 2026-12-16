@@ -1,0 +1,2689 @@
+@prefix bs: <http://fmfi.uniba.sk/brawlstars#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://fmfi.uniba.sk/brawlstars#Bull;ElPrimo> bs:hasAbility bs:SuperChargeGear .
+
+<http://fmfi.uniba.sk/brawlstars#Jessie;Penny> bs:hasAbility bs:PetPowerGear .
+
+bs:Barley a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Barley"^^xsd:string ;
+    bs:hasAbility bs:Barley_BottledUpRage,
+        bs:Barley_ExtraNoxious,
+        bs:Barley_HerbalTonic,
+        bs:Barley_LastCall,
+        bs:Barley_MedicalUse,
+        bs:Barley_StickySyrupMixer,
+        bs:Barley_Undiluted,
+        bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Artillery ;
+    bs:hasRarity bs:Rare ;
+    bs:health 5400 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Thrower who lobs bottles over walls, leaving burning puddles that deny an area."^^xsd:string .
+
+bs:Bea a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Bea"^^xsd:string ;
+    bs:hasAbility bs:Bea_BigSting,
+        bs:Bea_HoneyMolasses,
+        bs:Bea_Honeycomb,
+        bs:Bea_InstaBeaload,
+        bs:Bea_IronHive,
+        bs:Bea_ProtectTheQueen,
+        bs:Bea_RattledHive,
+        bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Marksman ;
+    bs:hasRarity bs:Epic ;
+    bs:health 5600 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Marksman whose shot gets supercharged after a hit; her Super fires bees that slow enemies."^^xsd:string .
+
+bs:Brock a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Brock"^^xsd:string ;
+    bs:hasAbility bs:Brock_MoreRockets,
+        bs:Brock_RocketBarrage,
+        bs:Brock_RocketFuel,
+        bs:Brock_RocketLaces,
+        bs:Brock_RocketNo4,
+        bs:Brock_RocketRain,
+        bs:Brock_Rockets,
+        bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Marksman ;
+    bs:hasRarity bs:Rare ;
+    bs:health 6000 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Rocket launcher marksman with long range. His Super rains rockets over an area and breaks walls."^^xsd:string .
+
+bs:Bull a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Bull"^^xsd:string ;
+    bs:hasAbility bs:Bull_Berserker,
+        bs:Bull_Bulldozer,
+        bs:Bull_DoubleBarrel,
+        bs:Bull_JawsOfSteel,
+        bs:Bull_Stomper,
+        bs:Bull_TBoneMissile,
+        bs:Bull_ToughGuy,
+        bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Tank ;
+    bs:hasRarity bs:Rare ;
+    bs:health 10000 ;
+    bs:movementSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Tough tank with a close-range shotgun. His Super is a long charge that breaks walls."^^xsd:string .
+
+bs:Byron a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Byron"^^xsd:string ;
+    bs:hasAbility bs:Byron_BoosterShots,
+        bs:Byron_CarefulDose,
+        bs:Byron_FullTreatment,
+        bs:Byron_Injection,
+        bs:Byron_Malaise,
+        bs:Byron_ShotInTheArm,
+        bs:Byron_UnstableConcoction,
+        bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Support ;
+    bs:hasRarity bs:Mythic ;
+    bs:health 5200 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Support marksman whose darts poison enemies and heal allies; his Super is a big healing or damaging grenade."^^xsd:string .
+
+bs:Colt a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Colt"^^xsd:string ;
+    bs:hasAbility bs:Colt_BulletStorm,
+        bs:Colt_DualWielding,
+        bs:Colt_DualWieldingBuffie,
+        bs:Colt_MagnumSpecial,
+        bs:Colt_MagnumSpecialBuffie,
+        bs:Colt_SilverBullet,
+        bs:Colt_SilverBulletBuffie,
+        bs:Colt_SixShooters,
+        bs:Colt_SlickBoots,
+        bs:Colt_SlickBootsBuffie,
+        bs:Colt_Speedloader,
+        bs:Colt_SpeedloaderBuffie,
+        bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:DamageDealer ;
+    bs:hasRarity bs:Rare ;
+    bs:health 6200 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Long-range gunslinger who fires a straight line of bullets. High damage if you aim well; his Super breaks walls."^^xsd:string .
+
+bs:Crow a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Crow"^^xsd:string ;
+    bs:hasAbility bs:Crow_CarrionCrow,
+        bs:Crow_CarrionCrowBuffie,
+        bs:Crow_ExtraToxic,
+        bs:Crow_ExtraToxicBuffie,
+        bs:Crow_Instapoison,
+        bs:Crow_InstapoisonBuffie,
+        bs:Crow_SlowingToxin,
+        bs:Crow_SlowingToxinBuffie,
+        bs:Crow_Switchblade,
+        bs:Crow_Swoop,
+        bs:Crow_UtilityKnives,
+        bs:Crow_UtilityKnivesBuffie,
+        bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Assassin ;
+    bs:hasRarity bs:Legendary ;
+    bs:health 5600 ;
+    bs:movementSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Throws poisoned daggers; poison reduces enemy healing. His Super is a long jump."^^xsd:string .
+
+bs:Darryl a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Darryl"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:Darryl_BarrelOBullets,
+        bs:Darryl_BarrelRoll,
+        bs:Darryl_DoubleDeuce,
+        bs:Darryl_RecoilingRotator,
+        bs:Darryl_RollingReload,
+        bs:Darryl_SteelHoops,
+        bs:Darryl_TarBarrel,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Tank ;
+    bs:hasRarity bs:SuperRare ;
+    bs:health 11000 ;
+    bs:movementSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Barrel robot with two shotguns. His Super rolls him into enemies, knocking them back."^^xsd:string .
+
+bs:Dynamike a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Dynamike"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:Dynamike_BigBarrelOBoom,
+        bs:Dynamike_Boomer,
+        bs:Dynamike_Demolition,
+        bs:Dynamike_DynaJump,
+        bs:Dynamike_FidgetSpinner,
+        bs:Dynamike_SatchelCharge,
+        bs:Dynamike_ShortFuse,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Artillery ;
+    bs:hasRarity bs:SuperRare ;
+    bs:health 6000 ;
+    bs:movementSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Miner who throws dynamite over walls. His Super is a big barrel bomb that breaks walls."^^xsd:string .
+
+bs:Edgar a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Edgar"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:Edgar_FightClub,
+        bs:Edgar_Fisticuffs,
+        bs:Edgar_HardLanding,
+        bs:Edgar_Hardcore,
+        bs:Edgar_LetsFly,
+        bs:Edgar_Outburst,
+        bs:Edgar_Vault,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Assassin ;
+    bs:hasRarity bs:Epic ;
+    bs:health 7400 ;
+    bs:movementSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Close-range fighter who heals himself with every hit. His Super jumps him onto enemies."^^xsd:string .
+
+bs:ElPrimo a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "El Primo"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:ElPrimo_AsteroidBelt,
+        bs:ElPrimo_ElFuego,
+        bs:ElPrimo_FistsOfFury,
+        bs:ElPrimo_FlyingElbowDrop,
+        bs:ElPrimo_GravityLeap,
+        bs:ElPrimo_MeteorRush,
+        bs:ElPrimo_SuplexSupplement,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Tank ;
+    bs:hasRarity bs:Rare ;
+    bs:health 13000 ;
+    bs:movementSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Wrestler tank with lots of health and rapid punches. His Super jumps onto enemies from far away."^^xsd:string .
+
+bs:Emz a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Emz"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:Emz_AcidSpray,
+        bs:Emz_AcidSprayBuffie,
+        bs:Emz_BadKarma,
+        bs:Emz_BadKarmaBuffie,
+        bs:Emz_CausticCharisma,
+        bs:Emz_Friendzoner,
+        bs:Emz_FriendzonerBuffie,
+        bs:Emz_Hype,
+        bs:Emz_HypeBuffie,
+        bs:Emz_OverhypedHaze,
+        bs:Emz_OverhypedHazeBuffie,
+        bs:Emz_Spray,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Controller ;
+    bs:hasRarity bs:Epic ;
+    bs:health 7800 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Controller with a wide hair-spray cloud that hits harder at longer range; her Super slows and damages around her."^^xsd:string .
+
+bs:Fang a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Fang"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:Fang_CornFu,
+        bs:Fang_DivineSoles,
+        bs:Fang_DragonKick,
+        bs:Fang_FreshKicks,
+        bs:Fang_RoundhouseKick,
+        bs:Fang_SneakAhead,
+        bs:Fang_WuShoe,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Assassin ;
+    bs:hasRarity bs:Mythic ;
+    bs:health 9600 ;
+    bs:movementSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Kung-fu assassin. His Super kicks from enemy to enemy in a chain."^^xsd:string .
+
+bs:Frank a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Frank"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:Frank_ActiveNoiseCanceling,
+        bs:Frank_ActiveNoiseCancelingBuffie,
+        bs:Frank_HammerHit,
+        bs:Frank_IrresistibleAttraction,
+        bs:Frank_IrresistibleAttractionBuffie,
+        bs:Frank_PowerGrab,
+        bs:Frank_PowerGrabBuffie,
+        bs:Frank_SeismicSmash,
+        bs:Frank_SeismicSmashBuffie,
+        bs:Frank_Sponge,
+        bs:Frank_SpongeBuffie,
+        bs:Frank_StunningBlow,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Tank ;
+    bs:hasRarity bs:Epic ;
+    bs:health 13600 ;
+    bs:movementSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Huge tank with a slow, wide hammer swing. His Super stuns everyone it hits and breaks walls."^^xsd:string .
+
+bs:Gene a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Gene"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:Gene_HyperHands,
+        bs:Gene_LampBlowout,
+        bs:Gene_MagicHand,
+        bs:Gene_MagicPuffs,
+        bs:Gene_SmokeBlast,
+        bs:Gene_SpiritSlap,
+        bs:Gene_VengefulSpirits,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Controller ;
+    bs:hasRarity bs:Mythic ;
+    bs:health 7600 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "His Super is a magic hand that grabs an enemy and pulls them to him."^^xsd:string .
+
+bs:Jessie a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Jessie"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Jessie_Energize,
+        bs:Jessie_RecoilSpring,
+        bs:Jessie_Scrappy,
+        bs:Jessie_Scrappy20,
+        bs:Jessie_ShockRifle,
+        bs:Jessie_Shocky,
+        bs:Jessie_SparkPlug,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Controller ;
+    bs:hasRarity bs:SuperRare ;
+    bs:health 6600 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Her energy orb bounces between enemies; her Super builds a turret that shoots automatically."^^xsd:string .
+
+bs:Leon a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Leon"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Leon_CloneProjector,
+        bs:Leon_CloneProjectorBuffie,
+        bs:Leon_Invisiheal,
+        bs:Leon_InvisihealBuffie,
+        bs:Leon_Limbo,
+        bs:Leon_LimboBuffie,
+        bs:Leon_LollipopDrop,
+        bs:Leon_LollipopDropBuffie,
+        bs:Leon_SmokeBomb,
+        bs:Leon_SmokeTrails,
+        bs:Leon_SmokeTrailsBuffie,
+        bs:Leon_SpinnerBlades,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Assassin ;
+    bs:hasRarity bs:Legendary ;
+    bs:health 6600 ;
+    bs:movementSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Stealthy assassin; his Super makes him invisible for a few seconds."^^xsd:string .
+
+bs:Max a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Max"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Max_FasterBlaster,
+        bs:Max_LetsGo,
+        bs:Max_PhaseShifter,
+        bs:Max_RunNGun,
+        bs:Max_SneakySneakers,
+        bs:Max_SuperCharged,
+        bs:Max_UnlimitedEnergy,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Support ;
+    bs:hasRarity bs:Mythic ;
+    bs:health 7000 ;
+    bs:movementSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Very fast support whose Super makes the whole team faster."^^xsd:string .
+
+bs:Mortis a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Mortis"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Mortis_BloodBoomerang,
+        bs:Mortis_BloodBoomerangBuffie,
+        bs:Mortis_CoiledSnake,
+        bs:Mortis_CoiledSnakeBuffie,
+        bs:Mortis_ComboSpinner,
+        bs:Mortis_ComboSpinnerBuffie,
+        bs:Mortis_CreatureOfTheNight,
+        bs:Mortis_CreatureOfTheNightBuffie,
+        bs:Mortis_CreepyHarvest,
+        bs:Mortis_CreepyHarvestBuffie,
+        bs:Mortis_LifeBlood,
+        bs:Mortis_ShovelSwing,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Assassin ;
+    bs:hasRarity bs:Mythic ;
+    bs:health 8000 ;
+    bs:movementSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Fast assassin who dashes with every attack; his Super steals health from enemies it hits."^^xsd:string .
+
+bs:Pam a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Pam"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Pam_MamasHug,
+        bs:Pam_MamasKiss,
+        bs:Pam_MamasLove,
+        bs:Pam_MamasSqueeze,
+        bs:Pam_PulseModulator,
+        bs:Pam_Scrapstorm,
+        bs:Pam_Scrapsucker,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Support ;
+    bs:hasRarity bs:Epic ;
+    bs:health 10000 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Support with lots of health and a spray of scrap; her Super places a turret that heals allies."^^xsd:string .
+
+bs:Penny a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Penny"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Penny_HeavyCoffers,
+        bs:Penny_MasterBlaster,
+        bs:Penny_NewLobber,
+        bs:Penny_OldLobber,
+        bs:Penny_Plunderbuss,
+        bs:Penny_SaltyBarrel,
+        bs:Penny_TrustySpyglass,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Controller ;
+    bs:hasRarity bs:SuperRare ;
+    bs:health 7000 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Her bag of coins splashes damage behind the target; her Super is a cannon that lobs bombs over walls."^^xsd:string .
+
+bs:Piper a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Piper"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Piper_Ambush,
+        bs:Piper_AutoAimer,
+        bs:Piper_Boppin,
+        bs:Piper_Gunbrella,
+        bs:Piper_HomemadeRecipe,
+        bs:Piper_Poppin,
+        bs:Piper_SnappySniping,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Marksman ;
+    bs:hasRarity bs:Epic ;
+    bs:health 5600 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Sniper whose shots deal more damage the farther they travel. Her Super jumps away and drops bombs."^^xsd:string .
+
+bs:Poco a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Poco"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Poco_DaCapo,
+        bs:Poco_Encore,
+        bs:Poco_MedicsMelody,
+        bs:Poco_PowerChord,
+        bs:Poco_ProtectiveTunes,
+        bs:Poco_ScreechingSolo,
+        bs:Poco_TuningFork,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Support ;
+    bs:hasRarity bs:Rare ;
+    bs:health 8000 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Musician support whose wide sound waves pass through walls; his Super heals all allies it touches."^^xsd:string .
+
+bs:Sandy a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Sandy"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Sandy_HealingWinds,
+        bs:Sandy_PebbleBlast,
+        bs:Sandy_RudeSands,
+        bs:Sandy_Sandstorm,
+        bs:Sandy_SleepStimulator,
+        bs:Sandy_SweetDreams,
+        bs:Sandy_SwiftWinds,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Controller ;
+    bs:hasRarity bs:Legendary ;
+    bs:health 8200 ;
+    bs:movementSpeed "Fast"^^xsd:string ;
+    rdfs:comment "His sand attack pierces enemies; his Super creates a sandstorm that hides allies."^^xsd:string .
+
+bs:Shelly a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Shelly"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:Shelly_BandAid,
+        bs:Shelly_BandAidBuffie,
+        bs:Shelly_Buckshot,
+        bs:Shelly_ClayPigeons,
+        bs:Shelly_ClayPigeonsBuffie,
+        bs:Shelly_DoubleBarrel,
+        bs:Shelly_DoubleBarrelBuffie,
+        bs:Shelly_FastForward,
+        bs:Shelly_FastForwardBuffie,
+        bs:Shelly_ShellShock,
+        bs:Shelly_ShellShockBuffie,
+        bs:Shelly_SuperShell,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:DamageDealer ;
+    bs:hasRarity bs:StartingBrawler ;
+    bs:health 7800 ;
+    bs:movementSpeed "Fast"^^xsd:string ;
+    rdfs:comment "The starting brawler. Shotgun spread that hits hard up close; her Super blasts enemies back and breaks walls."^^xsd:string .
+
+bs:Spike a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Spike"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:Spike_BloomingSeason,
+        bs:Spike_BloomingSeasonBuffie,
+        bs:Spike_Curveball,
+        bs:Spike_CurveballBuffie,
+        bs:Spike_Fertilize,
+        bs:Spike_FertilizeBuffie,
+        bs:Spike_LifePlant,
+        bs:Spike_LifePlantBuffie,
+        bs:Spike_NeedleGrenade,
+        bs:Spike_PoppingPincushion,
+        bs:Spike_PoppingPincushionBuffie,
+        bs:Spike_StickAround,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:DamageDealer ;
+    bs:hasRarity bs:Legendary ;
+    bs:health 6000 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Cactus whose grenade splits into spikes; his Super slows enemies inside a spiky area."^^xsd:string .
+
+bs:Sprout a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Sprout"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:Sprout_GardenMulcher,
+        bs:Sprout_Hedge,
+        bs:Sprout_Overgrowth,
+        bs:Sprout_Photosynthesis,
+        bs:Sprout_SeedBomb,
+        bs:Sprout_Thorns,
+        bs:Sprout_Transplant,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Artillery ;
+    bs:hasRarity bs:Mythic ;
+    bs:health 6400 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Robot thrower whose seeds bounce off walls; his Super grows a temporary wall."^^xsd:string .
+
+bs:Tara a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Tara"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:Tara_BlackPortal,
+        bs:Tara_Gravity,
+        bs:Tara_HealingShade,
+        bs:Tara_PsychicEnhancer,
+        bs:Tara_Supermassive,
+        bs:Tara_SupportFromBeyond,
+        bs:Tara_TripleTarot,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:DamageDealer ;
+    bs:hasRarity bs:Mythic ;
+    bs:health 6600 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Her Super is a black hole that pulls enemies together."^^xsd:string .
+
+bs:Tick a bs:Brawler,
+        owl:NamedIndividual ;
+    rdfs:label "Tick"^^xsd:string ;
+    bs:hasAbility bs:DamageGear,
+        bs:GadgetCooldownGear,
+        bs:HealthGear,
+        bs:ShieldGear,
+        bs:SpeedGear,
+        bs:Tick_AutomaTickReload,
+        bs:Tick_Headfirst,
+        bs:Tick_Headstrong,
+        bs:Tick_LastHurrah,
+        bs:Tick_MineMania,
+        bs:Tick_Minimines,
+        bs:Tick_WellOiled,
+        bs:VisionGear ;
+    bs:hasBrawlerClass bs:Artillery ;
+    bs:hasRarity bs:SuperRare ;
+    bs:health 4800 ;
+    bs:movementSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Low-health robot who throws mines that split apart; his Super is a self-guided exploding head."^^xsd:string .
+
+bs:Barley_BottledUpRage a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Bottled-Up Rage"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Super throws extra brews that destroy bushes."^^xsd:string .
+
+bs:Barley_ExtraNoxious a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Extra Noxious"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 200 ] ;
+    rdfs:comment "Main attack deals more damage."^^xsd:string .
+
+bs:Barley_HerbalTonic a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Herbal Tonic"^^xsd:string ;
+    bs:cooldown 17 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 405 ] ;
+    rdfs:comment "Throws a healing potion for allies."^^xsd:string .
+
+bs:Barley_LastCall a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Last Call"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1600 ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Throws several bottles that cover a big area in flames."^^xsd:string .
+
+bs:Barley_MedicalUse a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Medical Use"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 270 ] ;
+    rdfs:comment "Heals himself every time he attacks."^^xsd:string .
+
+bs:Barley_StickySyrupMixer a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Sticky Syrup Mixer"^^xsd:string ;
+    bs:cooldown 18 ;
+    bs:hasEffect [ a bs:SlowEffect ] ;
+    rdfs:comment "Throws a puddle that slows enemies."^^xsd:string .
+
+bs:Barley_Undiluted a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Undiluted"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1600 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Slow"^^xsd:string ;
+    rdfs:comment "Lobs a bottle over walls that leaves a burning puddle."^^xsd:string .
+
+bs:Bea_BigSting a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Big Sting"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1600 ] ;
+    bs:range "Very Long"^^xsd:string ;
+    bs:reloadSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Long-range shot; a hit makes the next shot supercharged."^^xsd:string .
+
+bs:Bea_HoneyMolasses a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Honey Molasses"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:SlowEffect ] ;
+    rdfs:comment "Releases a sticky area that slows enemies."^^xsd:string .
+
+bs:Bea_Honeycomb a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Honeycomb"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.3"^^xsd:float ] ;
+    rdfs:comment "Gets a 30% shield while her Big Sting is supercharged."^^xsd:string .
+
+bs:Bea_InstaBeaload a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Insta Beaload"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ] ;
+    rdfs:comment "Missing a supercharged shot still keeps the charge."^^xsd:string .
+
+bs:Bea_IronHive a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Iron Hive"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 260 ],
+        [ a bs:SlowEffect ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Fires a swarm of bees that slows enemies."^^xsd:string .
+
+bs:Bea_ProtectTheQueen a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Protect The Queen"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Super projectiles split into two."^^xsd:string .
+
+bs:Bea_RattledHive a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Rattled Hive"^^xsd:string ;
+    bs:cooldown 24 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 600 ] ;
+    rdfs:comment "Releases bees that hunt nearby enemies."^^xsd:string .
+
+bs:Brock_MoreRockets a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "More Rockets!"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ] ;
+    rdfs:comment "Super fires extra rockets."^^xsd:string .
+
+bs:Brock_RocketBarrage a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Rocket Barrage"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Rockets fired during the Super are cluster bombs."^^xsd:string .
+
+bs:Brock_RocketFuel a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Rocket Fuel"^^xsd:string ;
+    bs:cooldown 22 ;
+    bs:hasEffect [ a bs:WallBreakEffect ] ;
+    rdfs:comment "Next rocket is a big rocket that destroys walls."^^xsd:string .
+
+bs:Brock_RocketLaces a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Rocket Laces"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:KnockbackEffect ],
+        [ a bs:ObstaclePassingEffect ] ;
+    rdfs:comment "Jumps to a target area, knocking back nearby enemies on take-off and landing."^^xsd:string .
+
+bs:Brock_RocketNo4 a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Rocket No. 4"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectAmount 1 ] ;
+    rdfs:comment "Can hold four rockets instead of three."^^xsd:string .
+
+bs:Brock_RocketRain a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Rocket Rain"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 2080 ],
+        [ a bs:WallBreakEffect ] ;
+    bs:range "Very Long"^^xsd:string ;
+    rdfs:comment "Rains a barrage of rockets over a large area; breaks walls."^^xsd:string .
+
+bs:Brock_Rockets a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Rockets"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 2320 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Slow"^^xsd:string ;
+    rdfs:comment "Fires a single long-range rocket that explodes in a small area."^^xsd:string .
+
+bs:Bull_Berserker a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Berserker"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "1.0"^^xsd:float ] ;
+    rdfs:comment "Reloads much faster when his health is low."^^xsd:string .
+
+bs:Bull_Bulldozer a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Bulldozer"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 2000 ],
+        [ a bs:LungeEffect ],
+        [ a bs:KnockbackEffect ],
+        [ a bs:WallBreakEffect ] ;
+    bs:range "Very Long"^^xsd:string ;
+    rdfs:comment "Charges forward a long distance, breaking walls and knocking enemies back."^^xsd:string .
+
+bs:Bull_DoubleBarrel a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Double-Barrel"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 880 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Short-range shotgun blast that hurts a lot up close."^^xsd:string .
+
+bs:Bull_JawsOfSteel a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Jaws of Steel"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.8"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Takes 80% less damage while using Super."^^xsd:string .
+
+bs:Bull_Stomper a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Stomper"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:StunEffect ],
+        [ a bs:SlowEffect ] ;
+    rdfs:comment "Stomps the ground, slowing nearby enemies; already slowed enemies are stunned."^^xsd:string .
+
+bs:Bull_TBoneMissile a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "T-Bone Missile"^^xsd:string ;
+    bs:cooldown 18 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 400 ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 800 ] ;
+    rdfs:comment "Throws a projectile at an enemy that deals damage and heals Bull if it hits."^^xsd:string .
+
+bs:Bull_ToughGuy a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Tough Guy"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.3"^^xsd:float ] ;
+    rdfs:comment "Gains a shield when his health is low."^^xsd:string .
+
+bs:Byron_BoosterShots a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Booster Shots"^^xsd:string ;
+    bs:cooldown 18 ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectAmount 3 ] ;
+    rdfs:comment "Next attack fires 3 darts instead of one, each a bit weaker."^^xsd:string .
+
+bs:Byron_CarefulDose a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Careful Dose"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 760 ],
+        [ a bs:HealingEffect ] ;
+    bs:range "Very Long"^^xsd:string ;
+    bs:reloadSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Dart that poisons enemies or heals allies over time."^^xsd:string .
+
+bs:Byron_FullTreatment a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Full Treatment"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 3000 ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Grenade that heals allies and damages enemies in an area."^^xsd:string .
+
+bs:Byron_Injection a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Injection"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ] ;
+    rdfs:comment "Every 3.5 seconds his next attack pierces through targets."^^xsd:string .
+
+bs:Byron_Malaise a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Malaise"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingReductionEffect ;
+            bs:effectDuration "9.0"^^xsd:float ;
+            bs:effectPercentage "0.75"^^xsd:float ] ;
+    rdfs:comment "Super makes enemies heal less."^^xsd:string .
+
+bs:Byron_ShotInTheArm a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Shot In The Arm"^^xsd:string ;
+    bs:cooldown 17 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 597 ;
+            bs:effectDuration "3.0"^^xsd:float ] ;
+    rdfs:comment "Heals himself over time."^^xsd:string .
+
+bs:Byron_UnstableConcoction a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Unstable Concoction"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Super also fires his main attack in all directions from the point of impact."^^xsd:string .
+
+bs:Colt_BulletStorm a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Bullet Storm"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 640 ],
+        [ a bs:WallBreakEffect ] ;
+    bs:range "Very Long"^^xsd:string ;
+    rdfs:comment "Long burst of bullets that breaks walls."^^xsd:string .
+
+bs:Colt_DualWielding a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Dual Wielding"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Super is 120% wider."^^xsd:string .
+
+bs:Colt_DualWieldingBuffie a bs:HyperBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Dual Wielding Buffie"^^xsd:string ;
+    rdfs:comment "Fires bullets faster during Hypercharge."^^xsd:string .
+
+bs:Colt_MagnumSpecial a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Magnum Special"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.11"^^xsd:float ] ;
+    rdfs:comment "Longer attack range and faster bullets."^^xsd:string .
+
+bs:Colt_MagnumSpecialBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Magnum Special Buffie"^^xsd:string ;
+    rdfs:comment "More damage to distant targets."^^xsd:string .
+
+bs:Colt_SilverBullet a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Silver Bullet"^^xsd:string ;
+    bs:cooldown 17 ;
+    bs:hasEffect [ a bs:WallBreakEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 600 ] ;
+    rdfs:comment "Next shot is a single powerful bullet that breaks walls."^^xsd:string .
+
+bs:Colt_SilverBulletBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Silver Bullet Buffie"^^xsd:string ;
+    rdfs:comment "Fires a larger bullet that deals more damage."^^xsd:string .
+
+bs:Colt_SixShooters a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Six-Shooters"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 720 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Fires a straight burst of six bullets at long range."^^xsd:string .
+
+bs:Colt_SlickBoots a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Slick Boots"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.13"^^xsd:float ] ;
+    rdfs:comment "Faster movement."^^xsd:string .
+
+bs:Colt_SlickBootsBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Slick Boots Buffie"^^xsd:string ;
+    rdfs:comment "Gains movement speed when dealing damage."^^xsd:string .
+
+bs:Colt_Speedloader a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Speedloader"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 320 ],
+        [ a bs:SlowEffect ] ;
+    rdfs:comment "Fires two quick shots that slow targets."^^xsd:string .
+
+bs:Colt_SpeedloaderBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Speedloader Buffie"^^xsd:string ;
+    rdfs:comment "Each hit steals 1 ammo from the enemy."^^xsd:string .
+
+bs:Crow_CarrionCrow a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Carrion Crow"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectPercentage "0.3"^^xsd:float ] ;
+    rdfs:comment "Deals more damage to low-health enemies."^^xsd:string .
+
+bs:Crow_CarrionCrowBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Carrion Crow Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectDuration "1.0"^^xsd:float ] ;
+    rdfs:comment "Poison lasts 1 second longer."^^xsd:string .
+
+bs:Crow_ExtraToxic a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Extra Toxic"^^xsd:string ;
+    bs:hasEffect [ a bs:DebuffEffect ;
+            bs:effectPercentage "0.15"^^xsd:float ] ;
+    rdfs:comment "Poisoned enemies deal less damage."^^xsd:string .
+
+bs:Crow_ExtraToxicBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Extra Toxic Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Crow deals 5% more damage for each poisoned enemy."^^xsd:string .
+
+bs:Crow_Instapoison a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Instapoison"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "1.5"^^xsd:float ] ;
+    rdfs:comment "Instantly deals all remaining poison damage to poisoned enemies and gains a shield."^^xsd:string .
+
+bs:Crow_InstapoisonBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Instapoison Buffie"^^xsd:string ;
+    rdfs:comment "Also refreshes the poison duration."^^xsd:string .
+
+bs:Crow_SlowingToxin a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Slowing Toxin"^^xsd:string ;
+    bs:cooldown 17 ;
+    bs:hasEffect [ a bs:SlowEffect ;
+            bs:effectDuration "2.0"^^xsd:float ] ;
+    rdfs:comment "Throws a kunai that damages, slows and poisons the first enemy hit."^^xsd:string .
+
+bs:Crow_SlowingToxinBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Slowing Toxin Buffie"^^xsd:string ;
+    rdfs:comment "The kunai bounces to nearby targets with the same effect."^^xsd:string .
+
+bs:Crow_Switchblade a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Switchblade"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 640 ],
+        [ a bs:HealingReductionEffect ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Throws three poisoned daggers."^^xsd:string .
+
+bs:Crow_Swoop a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Swoop"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 640 ],
+        [ a bs:ObstaclePassingEffect ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Long jump that throws daggers on take-off and landing."^^xsd:string .
+
+bs:Crow_UtilityKnives a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Utility Knives"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Knives pierce and return like boomerangs."^^xsd:string .
+
+bs:Crow_UtilityKnivesBuffie a bs:HyperBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Utility Knives Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectPercentage "0.8"^^xsd:float ] ;
+    rdfs:comment "Main attacks also pierce and return, dealing 20% less damage on the way back."^^xsd:string .
+
+bs:Darryl_BarrelOBullets a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Barrel o' Bullets"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 300 ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Shotguns fire all around him during Super."^^xsd:string .
+
+bs:Darryl_BarrelRoll a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Barrel Roll"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1440 ],
+        [ a bs:LungeEffect ],
+        [ a bs:KnockbackEffect ] ;
+    bs:range "Normal"^^xsd:string ;
+    rdfs:comment "Rolls quickly forward, knocking enemies back."^^xsd:string .
+
+bs:Darryl_DoubleDeuce a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Double Deuce"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 480 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Two shotgun blasts in quick succession."^^xsd:string .
+
+bs:Darryl_RecoilingRotator a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Recoiling Rotator"^^xsd:string ;
+    bs:cooldown 12 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 300 ] ;
+    rdfs:comment "Spins and fires bullets all around him."^^xsd:string .
+
+bs:Darryl_RollingReload a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Rolling Reload"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectDuration "5.0"^^xsd:float ;
+            bs:effectPercentage "1.0"^^xsd:float ] ;
+    rdfs:comment "Reloads quickly after using his Super."^^xsd:string .
+
+bs:Darryl_SteelHoops a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Steel Hoops"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectDuration "2.0"^^xsd:float ;
+            bs:effectPercentage "0.25"^^xsd:float ] ;
+    rdfs:comment "Takes less damage after using his Super."^^xsd:string .
+
+bs:Darryl_TarBarrel a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Tar Barrel"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:SlowEffect ;
+            bs:effectDuration "5.0"^^xsd:float ] ;
+    rdfs:comment "Creates a slowing area around himself for 5 seconds."^^xsd:string .
+
+bs:Dynamike_BigBarrelOBoom a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Big Barrel o' Boom"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 4400 ],
+        [ a bs:KnockbackEffect ],
+        [ a bs:WallBreakEffect ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Throws a big barrel bomb that knocks back enemies and breaks walls."^^xsd:string .
+
+bs:Dynamike_Boomer a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Boomer"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Super bomb spawns smaller bombs."^^xsd:string .
+
+bs:Dynamike_Demolition a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Demolition"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 800 ] ;
+    rdfs:comment "Super deals extra damage."^^xsd:string .
+
+bs:Dynamike_DynaJump a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Dyna-Jump"^^xsd:string ;
+    bs:hasEffect [ a bs:ObstaclePassingEffect ] ;
+    rdfs:comment "Can jump over walls by blasting his own dynamite."^^xsd:string .
+
+bs:Dynamike_FidgetSpinner a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Fidget Spinner"^^xsd:string ;
+    bs:cooldown 12 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1200 ] ;
+    rdfs:comment "Spins and damages enemies around him."^^xsd:string .
+
+bs:Dynamike_SatchelCharge a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Satchel Charge"^^xsd:string ;
+    bs:cooldown 23 ;
+    bs:hasEffect [ a bs:StunEffect ;
+            bs:effectDuration "1.5"^^xsd:float ] ;
+    rdfs:comment "Next dynamite stuns enemies it hits."^^xsd:string .
+
+bs:Dynamike_ShortFuse a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Short Fuse"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1600 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Throws two sticks of dynamite over walls."^^xsd:string .
+
+bs:Edgar_FightClub a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Fight Club"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1080 ],
+        [ a bs:LifestealEffect ] ;
+    bs:range "Short"^^xsd:string ;
+    bs:reloadSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Two quick punches; heals Edgar for part of the damage dealt."^^xsd:string .
+
+bs:Edgar_Fisticuffs a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Fisticuffs"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectPercentage "0.25"^^xsd:float ] ;
+    rdfs:comment "Heals more from his attacks."^^xsd:string .
+
+bs:Edgar_HardLanding a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Hard Landing"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 743 ] ;
+    rdfs:comment "Super damages enemies where he lands."^^xsd:string .
+
+bs:Edgar_Hardcore a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Hardcore"^^xsd:string ;
+    bs:cooldown 17 ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectAmount 1850 ] ;
+    rdfs:comment "Gains a temporary shield."^^xsd:string .
+
+bs:Edgar_LetsFly a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Let's Fly"^^xsd:string ;
+    bs:cooldown 18 ;
+    bs:hasEffect [ a bs:LungeEffect ] ;
+    rdfs:comment "Grabs the closest Brawler and jumps behind them."^^xsd:string .
+
+bs:Edgar_Outburst a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Outburst"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:SuperLoadEffect ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Gains Super charge and reload speed after Super."^^xsd:string .
+
+bs:Edgar_Vault a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Vault"^^xsd:string ;
+    bs:hasEffect [ a bs:SuperLoadEffect ],
+        [ a bs:ObstaclePassingEffect ],
+        [ a bs:AccelerateEffect ] ;
+    bs:range "Normal"^^xsd:string ;
+    rdfs:comment "Jumps over walls and enemies."^^xsd:string .
+
+bs:ElPrimo_AsteroidBelt a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Asteroid Belt"^^xsd:string ;
+    bs:cooldown 13 ;
+    bs:hasEffect [ a bs:WallBreakEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 1520 ] ;
+    rdfs:comment "Calls a small meteor down on the nearest enemy."^^xsd:string .
+
+bs:ElPrimo_ElFuego a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "El Fuego"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 893 ;
+            bs:effectDuration "4.0"^^xsd:float ] ;
+    rdfs:comment "Super sets enemies on fire."^^xsd:string .
+
+bs:ElPrimo_FistsOfFury a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Fists of Fury"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 760 ] ;
+    bs:range "Short"^^xsd:string ;
+    bs:reloadSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Rapid flurry of punches at very short range."^^xsd:string .
+
+bs:ElPrimo_FlyingElbowDrop a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Flying Elbow Drop"^^xsd:string ;
+    bs:hasEffect [ a bs:ObstaclePassingEffect ],
+        [ a bs:KnockbackEffect ],
+        [ a bs:WallBreakEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 1920 ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Jumps far and slams down on enemies; breaks walls."^^xsd:string .
+
+bs:ElPrimo_GravityLeap a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Gravity Leap"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Super pulls enemies to the landing point."^^xsd:string .
+
+bs:ElPrimo_MeteorRush a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Meteor Rush"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectDuration "4.0"^^xsd:float ;
+            bs:effectPercentage "0.25"^^xsd:float ] ;
+    rdfs:comment "Moves faster after using his Super."^^xsd:string .
+
+bs:ElPrimo_SuplexSupplement a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Suplex Supplement"^^xsd:string ;
+    bs:cooldown 14 ;
+    bs:hasEffect [ a bs:KnockbackEffect ] ;
+    rdfs:comment "Grabs the nearest enemy and throws them behind him."^^xsd:string .
+
+bs:Emz_AcidSpray a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Acid Spray"^^xsd:string ;
+    bs:cooldown 12 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 560 ] ;
+    rdfs:comment "Hair spray that goes through walls."^^xsd:string .
+
+bs:Emz_AcidSprayBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Acid Spray Buffie"^^xsd:string ;
+    rdfs:comment "Slows enemies on hit."^^xsd:string .
+
+bs:Emz_BadKarma a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Bad Karma"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectPercentage "0.25"^^xsd:float ] ;
+    rdfs:comment "Spray damage increases the longer enemies stay in it."^^xsd:string .
+
+bs:Emz_BadKarmaBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Bad Karma Buffie"^^xsd:string ;
+    rdfs:comment "Enemies hit by her main attack briefly deal less damage."^^xsd:string .
+
+bs:Emz_CausticCharisma a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Caustic Charisma"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 480 ],
+        [ a bs:SlowEffect ] ;
+    bs:range "Short"^^xsd:string ;
+    rdfs:comment "Releases a cloud around her that slows and damages enemies."^^xsd:string .
+
+bs:Emz_Friendzoner a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Friendzoner"^^xsd:string ;
+    bs:cooldown 19 ;
+    bs:hasEffect [ a bs:KnockbackEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 600 ] ;
+    rdfs:comment "Pushes nearby enemies away from her."^^xsd:string .
+
+bs:Emz_FriendzonerBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Friendzoner Buffie"^^xsd:string ;
+    rdfs:comment "Knocks enemies back farther and briefly stuns them if they hit a wall."^^xsd:string .
+
+bs:Emz_Hype a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Hype"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 312 ] ;
+    rdfs:comment "Heals every second for each enemy inside her Super."^^xsd:string .
+
+bs:Emz_HypeBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Hype Buffie"^^xsd:string ;
+    rdfs:comment "Brief damage immunity when she activates her Super."^^xsd:string .
+
+bs:Emz_OverhypedHaze a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Overhyped Haze"^^xsd:string ;
+    bs:hasEffect [ a bs:KnockbackEffect ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Pushes enemies to the outer edge of the Super."^^xsd:string .
+
+bs:Emz_OverhypedHazeBuffie a bs:HyperBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Overhyped Haze Buffie"^^xsd:string ;
+    rdfs:comment "Her spray also poisons enemies."^^xsd:string .
+
+bs:Emz_Spray a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Spray"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1120 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Slow"^^xsd:string ;
+    rdfs:comment "Wide cloud of hair spray that keeps damaging enemies inside it."^^xsd:string .
+
+bs:Fang_CornFu a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Corn-Fu"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 544 ] ;
+    rdfs:comment "Fires popcorn kernels all around him."^^xsd:string .
+
+bs:Fang_DivineSoles a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Divine Soles"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectAmount 360 ] ;
+    rdfs:comment "Blocks part of the damage from incoming hits once every 3 seconds."^^xsd:string .
+
+bs:Fang_DragonKick a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Dragon Kick"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:ObstaclePassingEffect ] ;
+    rdfs:comment "Super goes through walls and drops popcorn."^^xsd:string .
+
+bs:Fang_FreshKicks a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Fresh Kicks"^^xsd:string ;
+    bs:hasEffect [ a bs:SuperLoadEffect ;
+            bs:effectPercentage "1.0"^^xsd:float ] ;
+    rdfs:comment "Defeating an enemy with his Super refreshes it."^^xsd:string .
+
+bs:Fang_RoundhouseKick a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Roundhouse Kick"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:StunEffect ;
+            bs:effectDuration "0.5"^^xsd:float ] ;
+    rdfs:comment "Kicks and stuns enemies around him."^^xsd:string .
+
+bs:Fang_SneakAhead a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Sneak Ahead"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 3000 ],
+        [ a bs:LungeEffect ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Flying kick that chains from enemy to enemy."^^xsd:string .
+
+bs:Fang_WuShoe a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Wu-Shoe"^^xsd:string ;
+    bs:hasEffect [ a bs:LungeEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 2720 ] ;
+    bs:range "Short"^^xsd:string ;
+    bs:reloadSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Throws a shoe; Fang dashes to the enemy it hits."^^xsd:string .
+
+bs:Frank_ActiveNoiseCanceling a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Active Noise Canceling"^^xsd:string ;
+    bs:cooldown 16 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 600 ],
+        [ a bs:BuffEffect ;
+            bs:effectDuration "3.5"^^xsd:float ] ;
+    rdfs:comment "Fires a soundwave and becomes immune to stuns, slows and knockback for a short time."^^xsd:string .
+
+bs:Frank_ActiveNoiseCancelingBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Active Noise Canceling Buffie"^^xsd:string ;
+    rdfs:comment "The soundwave also destroys enemy projectiles."^^xsd:string .
+
+bs:Frank_HammerHit a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Hammer Hit"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 2320 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Very Fast"^^xsd:string ;
+    rdfs:comment "Slow, wide hammer swing after a short wind-up."^^xsd:string .
+
+bs:Frank_IrresistibleAttraction a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Irresistible Attraction"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1240 ],
+        [ a bs:UtilityEffect ] ;
+    rdfs:comment "Pulls enemies in front of him closer."^^xsd:string .
+
+bs:Frank_IrresistibleAttractionBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Irresistible Attraction Buffie"^^xsd:string ;
+    rdfs:comment "Briefly slows enemies it hits."^^xsd:string .
+
+bs:Frank_PowerGrab a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Power Grab"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectDuration "12.0"^^xsd:float ;
+            bs:effectPercentage "0.15"^^xsd:float ] ;
+    rdfs:comment "Defeating an enemy boosts his damage."^^xsd:string .
+
+bs:Frank_PowerGrabBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Power Grab Buffie"^^xsd:string ;
+    rdfs:comment "Defeating a brawler boosts attack damage and heals him briefly."^^xsd:string .
+
+bs:Frank_SeismicSmash a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Seismic Smash"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Super hits a full circle around him."^^xsd:string .
+
+bs:Frank_SeismicSmashBuffie a bs:HyperBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Seismic Smash Buffie"^^xsd:string ;
+    rdfs:comment "Main attack speed is maxed while Hypercharged."^^xsd:string .
+
+bs:Frank_Sponge a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Sponge"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectAmount 680 ] ;
+    rdfs:comment "Has more maximum health."^^xsd:string .
+
+bs:Frank_SpongeBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Sponge Buffie"^^xsd:string ;
+    rdfs:comment "Takes less damage while above 50% health."^^xsd:string .
+
+bs:Frank_StunningBlow a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Stunning Blow"^^xsd:string ;
+    bs:hasEffect [ a bs:StunEffect ;
+            bs:effectDuration "2.0"^^xsd:float ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 2480 ],
+        [ a bs:WallBreakEffect ] ;
+    bs:range "Normal"^^xsd:string ;
+    rdfs:comment "Huge hammer slam that stuns enemies and breaks walls."^^xsd:string .
+
+bs:Gene_HyperHands a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Hyper Hands"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Super splits into three hands."^^xsd:string .
+
+bs:Gene_LampBlowout a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Lamp Blowout"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectPercentage "0.1"^^xsd:float ],
+        [ a bs:KnockbackEffect ] ;
+    rdfs:comment "Pushes nearby enemies away and heals 10% of his max health."^^xsd:string .
+
+bs:Gene_MagicHand a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Magic Hand"^^xsd:string ;
+    bs:hasEffect [ a bs:UtilityEffect ],
+        [ a bs:StunEffect ;
+            bs:effectDuration "0.5"^^xsd:float ] ;
+    bs:range "Very Long"^^xsd:string ;
+    rdfs:comment "Grabs an enemy and pulls them to Gene."^^xsd:string .
+
+bs:Gene_MagicPuffs a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Magic Puffs"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 304 ] ;
+    rdfs:comment "Heals nearby allies over time."^^xsd:string .
+
+bs:Gene_SmokeBlast a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Smoke Blast"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 2000 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Slow"^^xsd:string ;
+    rdfs:comment "Magic blast that splits into smaller pieces when it hits."^^xsd:string .
+
+bs:Gene_SpiritSlap a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Spirit Slap"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1000 ] ;
+    rdfs:comment "Magic Hand also damages the enemy it hits."^^xsd:string .
+
+bs:Gene_VengefulSpirits a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Vengeful Spirits"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 800 ] ;
+    rdfs:comment "Fires homing spirits at nearby enemies."^^xsd:string .
+
+bs:Jessie_Energize a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Energize"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ] ;
+    rdfs:comment "Main attack heals her turret."^^xsd:string .
+
+bs:Jessie_RecoilSpring a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Recoil Spring"^^xsd:string ;
+    bs:cooldown 11 ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectDuration "5.0"^^xsd:float ;
+            bs:effectPercentage "1.0"^^xsd:float ] ;
+    rdfs:comment "Turret attacks twice as fast for 5 seconds."^^xsd:string .
+
+bs:Jessie_Scrappy a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Scrappy!"^^xsd:string ;
+    bs:range "Normal"^^xsd:string ;
+    rdfs:comment "Builds a turret that automatically shoots nearby enemies."^^xsd:string .
+
+bs:Jessie_Scrappy20 a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Scrappy 2.0"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Turret has more health and damage."^^xsd:string .
+
+bs:Jessie_ShockRifle a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Shock Rifle"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 2120 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Energy orb that bounces from one enemy to the next."^^xsd:string .
+
+bs:Jessie_Shocky a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Shocky"^^xsd:string ;
+    rdfs:comment "Turret shots bounce between enemies."^^xsd:string .
+
+bs:Jessie_SparkPlug a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Spark Plug"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:SlowEffect ] ;
+    rdfs:comment "Turret pulses an electric field that slows nearby enemies."^^xsd:string .
+
+bs:Leon_CloneProjector a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Clone Projector"^^xsd:string ;
+    bs:cooldown 13 ;
+    bs:hasEffect [ a bs:UtilityEffect ] ;
+    rdfs:comment "Creates a clone to fool enemies."^^xsd:string .
+
+bs:Leon_CloneProjectorBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Clone Projector Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:UtilityEffect ] ;
+    rdfs:comment "Can reactivate the Gadget to swap places with the clone."^^xsd:string .
+
+bs:Leon_Invisiheal a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Invisiheal"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 720 ] ;
+    rdfs:comment "Heals while invisible."^^xsd:string .
+
+bs:Leon_InvisihealBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Invisiheal Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:UtilityEffect ;
+            bs:effectDuration "1.0"^^xsd:float ] ;
+    rdfs:comment "His Super lasts 1 second longer."^^xsd:string .
+
+bs:Leon_Limbo a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Limbo"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Stays invisible while attacking."^^xsd:string .
+
+bs:Leon_LimboBuffie a bs:HyperBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Limbo Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectPercentage "0.75"^^xsd:float ] ;
+    rdfs:comment "Main attacks deal at least 75% damage at any distance."^^xsd:string .
+
+bs:Leon_LollipopDrop a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Lollipop Drop"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:UtilityEffect ] ;
+    rdfs:comment "Drops a lollipop that makes allies invisible nearby."^^xsd:string .
+
+bs:Leon_LollipopDropBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Lollipop Drop Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.15"^^xsd:float ] ;
+    rdfs:comment "Leon and teammates move 15% faster inside the area."^^xsd:string .
+
+bs:Leon_SmokeBomb a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Smoke Bomb"^^xsd:string ;
+    bs:hasEffect [ a bs:UtilityEffect ;
+            bs:effectDuration "6.0"^^xsd:float ] ;
+    bs:range "Short"^^xsd:string ;
+    rdfs:comment "Makes Leon invisible for a few seconds."^^xsd:string .
+
+bs:Leon_SmokeTrails a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Smoke Trails"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.3"^^xsd:float ] ;
+    rdfs:comment "Moves faster while invisible."^^xsd:string .
+
+bs:Leon_SmokeTrailsBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Smoke Trails Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectPercentage "0.15"^^xsd:float ] ;
+    rdfs:comment "The first attack after leaving invisibility deals 15% more damage."^^xsd:string .
+
+bs:Leon_SpinnerBlades a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Spinner Blades"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 960 ] ;
+    bs:range "Very Long"^^xsd:string ;
+    bs:reloadSpeed "Slow"^^xsd:string ;
+    rdfs:comment "Throws four blades that deal more damage up close."^^xsd:string .
+
+bs:Max_FasterBlaster a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Faster Blaster"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 640 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Fires four quick shots in a row."^^xsd:string .
+
+bs:Max_LetsGo a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Let's Go!"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ] ;
+    bs:range "Short"^^xsd:string ;
+    rdfs:comment "Makes Max and nearby teammates move and reload faster."^^xsd:string .
+
+bs:Max_PhaseShifter a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Phase Shifter"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:LungeEffect ],
+        [ a bs:BuffEffect ] ;
+    rdfs:comment "Dashes forward and is immune to enemy damage while dashing."^^xsd:string .
+
+bs:Max_RunNGun a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Run n' Gun"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ] ;
+    rdfs:comment "Reloads faster while moving."^^xsd:string .
+
+bs:Max_SneakySneakers a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Sneaky Sneakers"^^xsd:string ;
+    bs:cooldown 24 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectDuration "2.0"^^xsd:float ] ;
+    rdfs:comment "Throws a lightning bolt, then blinks back to it and heals the damage taken since."^^xsd:string .
+
+bs:Max_SuperCharged a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Super Charged"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectDuration "0.25"^^xsd:float ] ;
+    rdfs:comment "Hitting enemies extends the duration of her Super."^^xsd:string .
+
+bs:Max_UnlimitedEnergy a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Unlimited Energy"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:SuperLoadEffect ;
+            bs:effectPercentage "0.25"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Gives each teammate an energy drink: more speed and 25% Super charge."^^xsd:string .
+
+bs:Mortis_BloodBoomerang a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Blood Boomerang"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:LifestealEffect ] ;
+    rdfs:comment "Super flies back to Mortis."^^xsd:string .
+
+bs:Mortis_BloodBoomerangBuffie a bs:HyperBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Blood Boomerang Buffie"^^xsd:string ;
+    rdfs:comment "A phantom attack hits the same area after a delay."^^xsd:string .
+
+bs:Mortis_CoiledSnake a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Coiled Snake"^^xsd:string ;
+    bs:hasEffect [ a bs:LungeEffect ] ;
+    rdfs:comment "Charges a longer dash."^^xsd:string .
+
+bs:Mortis_CoiledSnakeBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Coiled Snake Buffie"^^xsd:string ;
+    rdfs:comment "Damage reduction during his long dash."^^xsd:string .
+
+bs:Mortis_ComboSpinner a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Combo Spinner"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1000 ] ;
+    rdfs:comment "Spins his shovel, damaging enemies around him."^^xsd:string .
+
+bs:Mortis_ComboSpinnerBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Combo Spinner Buffie"^^xsd:string ;
+    rdfs:comment "Extra damage to low-health enemies."^^xsd:string .
+
+bs:Mortis_CreatureOfTheNight a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Creature of the Night"^^xsd:string ;
+    bs:cooldown 24 ;
+    bs:hasEffect [ a bs:LungeEffect ],
+        [ a bs:ObstaclePassingEffect ] ;
+    rdfs:comment "Turns into a flock of bats and travels to a target location."^^xsd:string .
+
+bs:Mortis_CreatureOfTheNightBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Creature of the Night Buffie"^^xsd:string ;
+    rdfs:comment "Damages enemies he passes through and heals for that damage."^^xsd:string .
+
+bs:Mortis_CreepyHarvest a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Creepy Harvest"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Defeated enemies leave life essence that heals him."^^xsd:string .
+
+bs:Mortis_CreepyHarvestBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Creepy Harvest Buffie"^^xsd:string ;
+    rdfs:comment "Gains stacking extra max health until defeated."^^xsd:string .
+
+bs:Mortis_LifeBlood a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Life Blood"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1800 ],
+        [ a bs:LifestealEffect ] ;
+    bs:range "Normal"^^xsd:string ;
+    rdfs:comment "Swarm of bats that damages enemies and heals Mortis."^^xsd:string .
+
+bs:Mortis_ShovelSwing a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Shovel Swing"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 2000 ],
+        [ a bs:LungeEffect ] ;
+    bs:range "Short"^^xsd:string ;
+    bs:reloadSpeed "Very Slow"^^xsd:string ;
+    rdfs:comment "Dashes forward and swings his shovel."^^xsd:string .
+
+bs:Pam_MamasHug a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Mama's Hug"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 50 ] ;
+    rdfs:comment "Main attack heals allies near her."^^xsd:string .
+
+bs:Pam_MamasKiss a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Mama's Kiss"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ] ;
+    bs:range "Normal"^^xsd:string ;
+    rdfs:comment "Places a turret that heals allies around it."^^xsd:string .
+
+bs:Pam_MamasLove a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Mama's Love"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Turret heals on deploy and overheals allies into a decaying shield."^^xsd:string .
+
+bs:Pam_MamasSqueeze a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Mama's Squeeze"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 480 ] ;
+    rdfs:comment "Healing turret also damages enemies."^^xsd:string .
+
+bs:Pam_PulseModulator a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Pulse Modulator"^^xsd:string ;
+    bs:cooldown 12 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 1000 ] ;
+    rdfs:comment "Her healing turret sends out an extra healing pulse."^^xsd:string .
+
+bs:Pam_Scrapstorm a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Scrapstorm"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 600 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Fast"^^xsd:string ;
+    rdfs:comment "Sprays a wide burst of scrap metal."^^xsd:string .
+
+bs:Pam_Scrapsucker a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Scrapsucker"^^xsd:string ;
+    bs:cooldown 17 ;
+    bs:hasEffect [ a bs:DebuffEffect ;
+            bs:effectPercentage "0.25"^^xsd:float ] ;
+    rdfs:comment "Next attack removes 25% of enemies' maximum ammo; Pam takes half of it for herself."^^xsd:string .
+
+bs:Penny_HeavyCoffers a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Heavy Coffers"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ] ;
+    rdfs:comment "Gold pouches burst in a wider cone after each hit."^^xsd:string .
+
+bs:Penny_MasterBlaster a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Master Blaster"^^xsd:string ;
+    bs:hasEffect [ a bs:KnockbackEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 686 ] ;
+    rdfs:comment "Cannon shots deal extra damage and knock back nearby enemies on landing."^^xsd:string .
+
+bs:Penny_NewLobber a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "New Lobber"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Cannon fires two cannonballs at a time."^^xsd:string .
+
+bs:Penny_OldLobber a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Old Lobber"^^xsd:string ;
+    bs:range "Normal"^^xsd:string ;
+    rdfs:comment "Places a cannon that lobs bombs at enemies over walls."^^xsd:string .
+
+bs:Penny_Plunderbuss a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Plunderbuss"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1960 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Slow"^^xsd:string ;
+    rdfs:comment "Bag of coins that splashes damage behind the first target hit."^^xsd:string .
+
+bs:Penny_SaltyBarrel a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Salty Barrel"^^xsd:string ;
+    bs:cooldown 18 ;
+    bs:hasEffect [ a bs:UtilityEffect ] ;
+    rdfs:comment "Drops a barrel of salt that blocks enemy shots; she can also burst her own gold pouches on it."^^xsd:string .
+
+bs:Penny_TrustySpyglass a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Trusty Spyglass"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:DamageEffect ] ;
+    rdfs:comment "Her cannon fires at every visible enemy in range."^^xsd:string .
+
+bs:PetPowerGear a bs:EpicGear,
+        owl:NamedIndividual ;
+    rdfs:label "Pet Power Gear"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.25"^^xsd:float ] ;
+    rdfs:comment "Pets and turrets are 25% stronger."^^xsd:string .
+
+bs:Piper_Ambush a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Ambush"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 595 ] ;
+    rdfs:comment "More damage when attacking from a bush."^^xsd:string .
+
+bs:Piper_AutoAimer a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Auto Aimer"^^xsd:string ;
+    bs:cooldown 18 ;
+    bs:hasEffect [ a bs:KnockbackEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 85 ] ;
+    rdfs:comment "Shoots enemies near her and knocks them back."^^xsd:string .
+
+bs:Piper_Boppin a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Boppin'"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "More bombs and terrain destruction on landing."^^xsd:string .
+
+bs:Piper_Gunbrella a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Gunbrella"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 3600 ] ;
+    bs:range "Very Long"^^xsd:string ;
+    bs:reloadSpeed "Very Slow"^^xsd:string ;
+    rdfs:comment "Long-range shot that deals more damage the farther it travels."^^xsd:string .
+
+bs:Piper_HomemadeRecipe a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Homemade Recipe"^^xsd:string ;
+    bs:cooldown 18 ;
+    bs:hasEffect [ a bs:BuffEffect ] ;
+    rdfs:comment "Next shot homes in on enemies."^^xsd:string .
+
+bs:Piper_Poppin a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Poppin'"^^xsd:string ;
+    bs:hasEffect [ a bs:ObstaclePassingEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 1800 ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Jumps away and drops bombs where she took off."^^xsd:string .
+
+bs:Piper_SnappySniping a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Snappy Sniping"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ] ;
+    rdfs:comment "Hitting enemies reloads some ammo."^^xsd:string .
+
+bs:Poco_DaCapo a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Da Capo!"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 479 ] ;
+    rdfs:comment "Main attack also heals allies."^^xsd:string .
+
+bs:Poco_Encore a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Encore"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 4200 ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Wave of music that heals every ally it touches."^^xsd:string .
+
+bs:Poco_MedicsMelody a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Medic's Melody"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectDuration "5.0"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Overheal becomes a decaying shield."^^xsd:string .
+
+bs:Poco_PowerChord a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Power Chord"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1520 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Wide sound wave that goes through walls and hits several enemies."^^xsd:string .
+
+bs:Poco_ProtectiveTunes a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Protective Tunes"^^xsd:string ;
+    bs:cooldown 24 ;
+    bs:hasEffect [ a bs:UtilityEffect ;
+            bs:effectDuration "4.0"^^xsd:float ] ;
+    rdfs:comment "Removes negative effects from nearby allies and makes them immune for 4 seconds."^^xsd:string .
+
+bs:Poco_ScreechingSolo a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Screeching Solo"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 760 ] ;
+    rdfs:comment "Super also damages enemies."^^xsd:string .
+
+bs:Poco_TuningFork a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Tuning Fork"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 400 ;
+            bs:effectDuration "5.0"^^xsd:float ] ;
+    rdfs:comment "Heals himself and nearby allies over time."^^xsd:string .
+
+bs:Sandy_HealingWinds a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Healing Winds"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 205 ] ;
+    rdfs:comment "Sandstorm also heals allies."^^xsd:string .
+
+bs:Sandy_PebbleBlast a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Pebble Blast"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1800 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Sand blast that pierces through enemies."^^xsd:string .
+
+bs:Sandy_RudeSands a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Rude Sands"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 108 ] ;
+    rdfs:comment "Sandstorm also damages enemies."^^xsd:string .
+
+bs:Sandy_Sandstorm a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Sandstorm"^^xsd:string ;
+    bs:hasEffect [ a bs:UtilityEffect ;
+            bs:effectDuration "9.0"^^xsd:float ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Sandstorm that hides allies inside it from enemies."^^xsd:string .
+
+bs:Sandy_SleepStimulator a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Sleep Stimulator"^^xsd:string ;
+    bs:cooldown 11 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectDuration "1.5"^^xsd:float ;
+            bs:effectPercentage "1.0"^^xsd:float ] ;
+    rdfs:comment "Falls asleep for 1.5 seconds and fully restores his health."^^xsd:string .
+
+bs:Sandy_SweetDreams a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Sweet Dreams"^^xsd:string ;
+    bs:cooldown 18 ;
+    bs:hasEffect [ a bs:StunEffect ;
+            bs:effectDuration "1.0"^^xsd:float ] ;
+    rdfs:comment "Next attack puts enemies to sleep."^^xsd:string .
+
+bs:Sandy_SwiftWinds a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Swift Winds"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:StunEffect ;
+            bs:effectDuration "0.5"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Allies inside the Sandstorm move 20% faster; the Super also silences enemies briefly."^^xsd:string .
+
+bs:Shelly_BandAid a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Band-Aid"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 1170 ] ;
+    rdfs:comment "Heals once when health drops low."^^xsd:string .
+
+bs:Shelly_BandAidBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Band-Aid Buffie"^^xsd:string ;
+    rdfs:comment "Briefly gains movement speed."^^xsd:string .
+
+bs:Shelly_Buckshot a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Buckshot"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 680 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Fires a wide spread of shells; more shells hit up close."^^xsd:string .
+
+bs:Shelly_ClayPigeons a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Clay Pigeons"^^xsd:string ;
+    bs:cooldown 18 ;
+    rdfs:comment "Next shots focus into a narrower, longer-range spread."^^xsd:string .
+
+bs:Shelly_ClayPigeonsBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Clay Pigeons Buffie"^^xsd:string ;
+    rdfs:comment "Attacks slow enemies, longer with each hit."^^xsd:string .
+
+bs:Shelly_DoubleBarrel a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Double Barrel"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Super Shell is 33% larger."^^xsd:string .
+
+bs:Shelly_DoubleBarrelBuffie a bs:HyperBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Double Barrel Buffie"^^xsd:string ;
+    rdfs:comment "Much faster main attack projectiles during Hypercharge."^^xsd:string .
+
+bs:Shelly_FastForward a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Fast Forward"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:LungeEffect ] ;
+    rdfs:comment "Dashes forward and fully reloads her ammo."^^xsd:string .
+
+bs:Shelly_FastForwardBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Fast Forward Buffie"^^xsd:string ;
+    rdfs:comment "Takes no damage while dashing."^^xsd:string .
+
+bs:Shelly_ShellShock a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Shell Shock"^^xsd:string ;
+    bs:hasEffect [ a bs:SlowEffect ;
+            bs:effectDuration "2.0"^^xsd:float ] ;
+    rdfs:comment "Super shells slow enemies."^^xsd:string .
+
+bs:Shelly_ShellShockBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Shell Shock Buffie"^^xsd:string ;
+    rdfs:comment "Her Super leaves a burning area."^^xsd:string .
+
+bs:Shelly_SuperShell a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Super Shell"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 720 ],
+        [ a bs:KnockbackEffect ],
+        [ a bs:WallBreakEffect ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Big shotgun blast that knocks enemies back and breaks walls."^^xsd:string .
+
+bs:Spike_BloomingSeason a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Blooming Season"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ] ;
+    rdfs:comment "Super has a 20% larger area."^^xsd:string .
+
+bs:Spike_BloomingSeasonBuffie a bs:HyperBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Blooming Season Buffie"^^xsd:string ;
+    rdfs:comment "Main attack needle grenades detonate twice."^^xsd:string .
+
+bs:Spike_Curveball a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Curveball"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ] ;
+    rdfs:comment "Spikes curve as they fly."^^xsd:string .
+
+bs:Spike_CurveballBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Curveball Buffie"^^xsd:string ;
+    rdfs:comment "Curving spikes have longer range."^^xsd:string .
+
+bs:Spike_Fertilize a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Fertilize"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 750 ] ;
+    rdfs:comment "Heals while standing in his Super area."^^xsd:string .
+
+bs:Spike_FertilizeBuffie a bs:StarBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Fertilize Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.3"^^xsd:float ] ;
+    rdfs:comment "Super projectiles travel faster."^^xsd:string .
+
+bs:Spike_LifePlant a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Life Plant"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:UtilityEffect ;
+            bs:effectAmount 1750 ],
+        [ a bs:HealingEffect ;
+            bs:effectAmount 900 ] ;
+    rdfs:comment "Plants a cactus that blocks shots and heals allies when destroyed."^^xsd:string .
+
+bs:Spike_LifePlantBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Life Plant Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 600 ] ;
+    rdfs:comment "When destroyed, deals area damage and pushes enemies back."^^xsd:string .
+
+bs:Spike_NeedleGrenade a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Needle Grenade"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1080 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Slow"^^xsd:string ;
+    rdfs:comment "Grenade that explodes into spikes flying outward."^^xsd:string .
+
+bs:Spike_PoppingPincushion a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Popping Pincushion"^^xsd:string ;
+    bs:cooldown 17 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 300 ] ;
+    rdfs:comment "Shoots spikes in all directions."^^xsd:string .
+
+bs:Spike_PoppingPincushionBuffie a bs:GadgetBuffie,
+        owl:NamedIndividual ;
+    rdfs:label "Popping Pincushion Buffie"^^xsd:string ;
+    bs:hasEffect [ a bs:StunEffect ;
+            bs:effectDuration "1.0"^^xsd:float ] ;
+    rdfs:comment "Enemies hit by 2 needles are rooted."^^xsd:string .
+
+bs:Spike_StickAround a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Stick Around!"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 800 ],
+        [ a bs:SlowEffect ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Spiky area that slows and damages enemies inside it."^^xsd:string .
+
+bs:Sprout_GardenMulcher a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Garden Mulcher"^^xsd:string ;
+    bs:cooldown 9 ;
+    bs:hasEffect [ a bs:HealingEffect ;
+            bs:effectAmount 960 ] ;
+    rdfs:comment "Consumes a bush to restore health."^^xsd:string .
+
+bs:Sprout_Hedge a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Hedge"^^xsd:string ;
+    bs:hasEffect [ a bs:UtilityEffect ] ;
+    bs:range "Normal"^^xsd:string ;
+    rdfs:comment "Grows a temporary wall that blocks enemies and shots."^^xsd:string .
+
+bs:Sprout_Overgrowth a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Overgrowth"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ] ;
+    rdfs:comment "Every 5 seconds the next Seed Bomb explodes in a larger area."^^xsd:string .
+
+bs:Sprout_Photosynthesis a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Photosynthesis"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ] ;
+    rdfs:comment "Gets a shield that protects him while he is inside a bush."^^xsd:string .
+
+bs:Sprout_SeedBomb a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Seed Bomb"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 2200 ] ;
+    bs:range "Normal"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Seed that bounces off walls and explodes."^^xsd:string .
+
+bs:Sprout_Thorns a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Thorns"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:DamageEffect ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Hedge damages nearby enemies."^^xsd:string .
+
+bs:Sprout_Transplant a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Transplant"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:SuperLoadEffect ;
+            bs:effectPercentage "1.0"^^xsd:float ] ;
+    rdfs:comment "Removes his hedge and refunds part of the Super."^^xsd:string .
+
+bs:SuperChargeGear a bs:EpicGear,
+        owl:NamedIndividual ;
+    rdfs:label "Super Charge Gear"^^xsd:string ;
+    bs:hasEffect [ a bs:SuperLoadEffect ;
+            bs:effectPercentage "0.1"^^xsd:float ] ;
+    rdfs:comment "Super charges 10% faster."^^xsd:string .
+
+bs:Tara_BlackPortal a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Black Portal"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ] ;
+    rdfs:comment "Super summons a shadow that fights for her."^^xsd:string .
+
+bs:Tara_Gravity a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Gravity"^^xsd:string ;
+    bs:hasEffect [ a bs:UtilityEffect ],
+        [ a bs:DamageEffect ;
+            bs:effectAmount 1600 ] ;
+    bs:range "Long"^^xsd:string ;
+    rdfs:comment "Black hole that pulls enemies together and damages them."^^xsd:string .
+
+bs:Tara_HealingShade a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Healing Shade"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ] ;
+    rdfs:comment "Super also heals allies."^^xsd:string .
+
+bs:Tara_PsychicEnhancer a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Psychic Enhancer"^^xsd:string ;
+    bs:cooldown 20 ;
+    bs:hasEffect [ a bs:UtilityEffect ;
+            bs:effectDuration "4.0"^^xsd:float ] ;
+    rdfs:comment "Lets allies see enemies hidden in bushes."^^xsd:string .
+
+bs:Tara_Supermassive a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Supermassive"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Super has a 20% larger area."^^xsd:string .
+
+bs:Tara_SupportFromBeyond a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Support from Beyond"^^xsd:string ;
+    bs:cooldown 17 ;
+    bs:hasEffect [ a bs:UtilityEffect ;
+            bs:effectDuration "6.0"^^xsd:float ] ;
+    rdfs:comment "Summons shadow allies that attack enemies."^^xsd:string .
+
+bs:Tara_TripleTarot a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Triple Tarot"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 960 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Normal"^^xsd:string ;
+    rdfs:comment "Throws three cards that pierce through enemies."^^xsd:string .
+
+bs:Tick_AutomaTickReload a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Automa-Tick Reload"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.09"^^xsd:float ] ;
+    rdfs:comment "Reloads faster."^^xsd:string .
+
+bs:Tick_Headfirst a bs:Super,
+        owl:NamedIndividual ;
+    rdfs:label "Headfirst"^^xsd:string ;
+    bs:range "Very Long"^^xsd:string ;
+    rdfs:comment "Throws his head, which chases enemies and explodes."^^xsd:string .
+
+bs:Tick_Headstrong a bs:Hypercharge,
+        owl:NamedIndividual ;
+    rdfs:label "Headstrong"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ],
+        [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.2"^^xsd:float ],
+        [ a bs:BuffEffect ;
+            bs:effectPercentage "0.05"^^xsd:float ] ;
+    rdfs:comment "Head leaves mini-mines when it explodes."^^xsd:string .
+
+bs:Tick_LastHurrah a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Last Hurrah"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 680 ],
+        [ a bs:ShieldEffect ;
+            bs:effectDuration "1.0"^^xsd:float ;
+            bs:effectPercentage "0.5"^^xsd:float ] ;
+    rdfs:comment "Gains a 50% shield for 1 second, then bursts out and damages nearby enemies."^^xsd:string .
+
+bs:Tick_MineMania a bs:Gadget,
+        owl:NamedIndividual ;
+    rdfs:label "Mine Mania"^^xsd:string ;
+    bs:cooldown 15 ;
+    bs:hasEffect [ a bs:DamageEffect ] ;
+    rdfs:comment "Next attack fires extra mines."^^xsd:string .
+
+bs:Tick_Minimines a bs:Attack,
+        owl:NamedIndividual ;
+    rdfs:label "Minimines"^^xsd:string ;
+    bs:hasEffect [ a bs:DamageEffect ;
+            bs:effectAmount 1360 ] ;
+    bs:range "Long"^^xsd:string ;
+    bs:reloadSpeed "Very Slow"^^xsd:string ;
+    rdfs:comment "Throws three mines that spread out and explode."^^xsd:string .
+
+bs:Tick_WellOiled a bs:StarPower,
+        owl:NamedIndividual ;
+    rdfs:label "Well Oiled"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ] ;
+    rdfs:comment "Regenerates health much sooner."^^xsd:string .
+
+bs:DamageGear a bs:SuperRareGear,
+        owl:NamedIndividual ;
+    rdfs:label "Damage Gear"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.15"^^xsd:float ] ;
+    rdfs:comment "+15% damage while below 50% health."^^xsd:string .
+
+bs:GadgetCooldownGear a bs:SuperRareGear,
+        owl:NamedIndividual ;
+    rdfs:label "Gadget Cooldown Gear"^^xsd:string ;
+    bs:hasEffect [ a bs:BuffEffect ;
+            bs:effectPercentage "0.15"^^xsd:float ] ;
+    rdfs:comment "Gadget cooldown is 15% shorter."^^xsd:string .
+
+bs:HealthGear a bs:SuperRareGear,
+        owl:NamedIndividual ;
+    rdfs:label "Health Gear"^^xsd:string ;
+    bs:hasEffect [ a bs:HealingEffect ] ;
+    rdfs:comment "Faster health regeneration while not taking damage."^^xsd:string .
+
+bs:ShieldGear a bs:SuperRareGear,
+        owl:NamedIndividual ;
+    rdfs:label "Shield Gear"^^xsd:string ;
+    bs:hasEffect [ a bs:ShieldEffect ;
+            bs:effectAmount 900 ] ;
+    rdfs:comment "900 health shield that regenerates while at full health."^^xsd:string .
+
+bs:SpeedGear a bs:SuperRareGear,
+        owl:NamedIndividual ;
+    rdfs:label "Speed Gear"^^xsd:string ;
+    bs:hasEffect [ a bs:AccelerateEffect ;
+            bs:effectPercentage "0.15"^^xsd:float ] ;
+    rdfs:comment "+15% movement speed in bushes."^^xsd:string .
+
+bs:VisionGear a bs:SuperRareGear,
+        owl:NamedIndividual ;
+    rdfs:label "Vision Gear"^^xsd:string ;
+    bs:hasEffect [ a bs:UtilityEffect ;
+            bs:effectDuration "2.0"^^xsd:float ] ;
+    rdfs:comment "Reveals enemies for 2 seconds after damaging them."^^xsd:string .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( bs:Shelly_Buckshot bs:Shelly_SuperShell bs:Shelly_FastForward bs:Shelly_ClayPigeons bs:Shelly_ShellShock bs:Shelly_BandAid bs:Shelly_DoubleBarrel bs:Colt_SixShooters bs:Colt_BulletStorm bs:Colt_Speedloader bs:Colt_SilverBullet bs:Colt_SlickBoots bs:Colt_MagnumSpecial bs:Colt_DualWielding bs:Bull_DoubleBarrel bs:Bull_Bulldozer bs:Bull_TBoneMissile bs:Bull_Stomper bs:Bull_Berserker bs:Bull_ToughGuy bs:Bull_JawsOfSteel bs:Brock_Rockets bs:Brock_RocketRain bs:Brock_RocketLaces bs:Brock_RocketFuel bs:Brock_MoreRockets bs:Brock_RocketNo4 bs:Brock_RocketBarrage bs:ElPrimo_FistsOfFury bs:ElPrimo_FlyingElbowDrop bs:ElPrimo_SuplexSupplement bs:ElPrimo_AsteroidBelt bs:ElPrimo_ElFuego bs:ElPrimo_MeteorRush bs:ElPrimo_GravityLeap bs:Poco_PowerChord bs:Poco_Encore bs:Poco_TuningFork bs:Poco_ProtectiveTunes bs:Poco_DaCapo bs:Poco_ScreechingSolo bs:Poco_MedicsMelody bs:Barley_Undiluted bs:Barley_LastCall bs:Barley_StickySyrupMixer bs:Barley_HerbalTonic bs:Barley_MedicalUse bs:Barley_ExtraNoxious bs:Barley_BottledUpRage bs:Jessie_ShockRifle bs:Jessie_Scrappy bs:Jessie_SparkPlug bs:Jessie_RecoilSpring bs:Jessie_Energize bs:Jessie_Shocky bs:Jessie_Scrappy20 bs:Penny_Plunderbuss bs:Penny_OldLobber bs:Penny_SaltyBarrel bs:Penny_TrustySpyglass bs:Penny_HeavyCoffers bs:Penny_MasterBlaster bs:Penny_NewLobber bs:Dynamike_ShortFuse bs:Dynamike_BigBarrelOBoom bs:Dynamike_FidgetSpinner bs:Dynamike_SatchelCharge bs:Dynamike_DynaJump bs:Dynamike_Demolition bs:Dynamike_Boomer bs:Tick_Minimines bs:Tick_Headfirst bs:Tick_MineMania bs:Tick_LastHurrah bs:Tick_WellOiled bs:Tick_AutomaTickReload bs:Tick_Headstrong bs:Darryl_DoubleDeuce bs:Darryl_BarrelRoll bs:Darryl_RecoilingRotator bs:Darryl_TarBarrel bs:Darryl_SteelHoops bs:Darryl_RollingReload bs:Darryl_BarrelOBullets bs:Piper_Gunbrella bs:Piper_Poppin bs:Piper_AutoAimer bs:Piper_HomemadeRecipe bs:Piper_Ambush bs:Piper_SnappySniping bs:Piper_Boppin bs:Bea_BigSting bs:Bea_IronHive bs:Bea_HoneyMolasses bs:Bea_RattledHive bs:Bea_InstaBeaload bs:Bea_Honeycomb bs:Bea_ProtectTheQueen bs:Frank_HammerHit bs:Frank_StunningBlow bs:Frank_ActiveNoiseCanceling bs:Frank_IrresistibleAttraction bs:Frank_PowerGrab bs:Frank_Sponge bs:Frank_SeismicSmash bs:Pam_Scrapstorm bs:Pam_MamasKiss bs:Pam_PulseModulator bs:Pam_Scrapsucker bs:Pam_MamasHug bs:Pam_MamasSqueeze bs:Pam_MamasLove bs:Edgar_FightClub bs:Edgar_Vault bs:Edgar_LetsFly bs:Edgar_Hardcore bs:Edgar_HardLanding bs:Edgar_Fisticuffs bs:Edgar_Outburst bs:Emz_Spray bs:Emz_CausticCharisma bs:Emz_Friendzoner bs:Emz_AcidSpray bs:Emz_BadKarma bs:Emz_Hype bs:Emz_OverhypedHaze bs:Mortis_ShovelSwing bs:Mortis_LifeBlood bs:Mortis_ComboSpinner bs:Mortis_CreatureOfTheNight bs:Mortis_CreepyHarvest bs:Mortis_CoiledSnake bs:Mortis_BloodBoomerang bs:Byron_CarefulDose bs:Byron_FullTreatment bs:Byron_ShotInTheArm bs:Byron_BoosterShots bs:Byron_Malaise bs:Byron_Injection bs:Byron_UnstableConcoction bs:Gene_SmokeBlast bs:Gene_MagicHand bs:Gene_LampBlowout bs:Gene_VengefulSpirits bs:Gene_MagicPuffs bs:Gene_SpiritSlap bs:Gene_HyperHands bs:Max_FasterBlaster bs:Max_LetsGo bs:Max_PhaseShifter bs:Max_SneakySneakers bs:Max_SuperCharged bs:Max_RunNGun bs:Max_UnlimitedEnergy bs:Sprout_SeedBomb bs:Sprout_Hedge bs:Sprout_GardenMulcher bs:Sprout_Transplant bs:Sprout_Overgrowth bs:Sprout_Photosynthesis bs:Sprout_Thorns bs:Fang_WuShoe bs:Fang_SneakAhead bs:Fang_CornFu bs:Fang_RoundhouseKick bs:Fang_FreshKicks bs:Fang_DivineSoles bs:Fang_DragonKick bs:Tara_TripleTarot bs:Tara_Gravity bs:Tara_PsychicEnhancer bs:Tara_SupportFromBeyond bs:Tara_BlackPortal bs:Tara_HealingShade bs:Tara_Supermassive bs:Spike_NeedleGrenade bs:Spike_StickAround bs:Spike_PoppingPincushion bs:Spike_LifePlant bs:Spike_Fertilize bs:Spike_Curveball bs:Spike_BloomingSeason bs:Crow_Switchblade bs:Crow_Swoop bs:Crow_Instapoison bs:Crow_SlowingToxin bs:Crow_ExtraToxic bs:Crow_CarrionCrow bs:Crow_UtilityKnives bs:Leon_SpinnerBlades bs:Leon_SmokeBomb bs:Leon_CloneProjector bs:Leon_LollipopDrop bs:Leon_SmokeTrails bs:Leon_Invisiheal bs:Leon_Limbo bs:Sandy_PebbleBlast bs:Sandy_Sandstorm bs:Sandy_SleepStimulator bs:Sandy_SweetDreams bs:Sandy_RudeSands bs:Sandy_HealingWinds bs:Sandy_SwiftWinds bs:Colt_SpeedloaderBuffie bs:Colt_SilverBulletBuffie bs:Colt_MagnumSpecialBuffie bs:Colt_SlickBootsBuffie bs:Colt_DualWieldingBuffie bs:Emz_AcidSprayBuffie bs:Emz_FriendzonerBuffie bs:Emz_BadKarmaBuffie bs:Emz_HypeBuffie bs:Emz_OverhypedHazeBuffie bs:Frank_ActiveNoiseCancelingBuffie bs:Frank_IrresistibleAttractionBuffie bs:Frank_PowerGrabBuffie bs:Frank_SpongeBuffie bs:Frank_SeismicSmashBuffie bs:Mortis_ComboSpinnerBuffie bs:Mortis_CreatureOfTheNightBuffie bs:Mortis_CoiledSnakeBuffie bs:Mortis_CreepyHarvestBuffie bs:Mortis_BloodBoomerangBuffie bs:Shelly_FastForwardBuffie bs:Shelly_ClayPigeonsBuffie bs:Shelly_BandAidBuffie bs:Shelly_ShellShockBuffie bs:Shelly_DoubleBarrelBuffie bs:Spike_LifePlantBuffie bs:Spike_PoppingPincushionBuffie bs:Spike_CurveballBuffie bs:Spike_FertilizeBuffie bs:Spike_BloomingSeasonBuffie bs:Crow_InstapoisonBuffie bs:Crow_SlowingToxinBuffie bs:Crow_ExtraToxicBuffie bs:Crow_CarrionCrowBuffie bs:Crow_UtilityKnivesBuffie bs:Leon_CloneProjectorBuffie bs:Leon_LollipopDropBuffie bs:Leon_SmokeTrailsBuffie bs:Leon_InvisihealBuffie bs:Leon_LimboBuffie bs:SpeedGear bs:HealthGear bs:DamageGear bs:VisionGear bs:ShieldGear bs:GadgetCooldownGear bs:SuperChargeGear bs:PetPowerGear ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( bs:Shelly bs:Colt bs:Bull bs:Brock bs:ElPrimo bs:Poco bs:Barley bs:Jessie bs:Penny bs:Dynamike bs:Tick bs:Darryl bs:Piper bs:Bea bs:Frank bs:Pam bs:Edgar bs:Emz bs:Mortis bs:Byron bs:Gene bs:Max bs:Sprout bs:Fang bs:Tara bs:Spike bs:Crow bs:Leon bs:Sandy ) .
+

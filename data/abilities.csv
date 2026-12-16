@@ -1,0 +1,244 @@
+id,brawler,type,label,comment,range,reloadSpeed,cooldown
+Shelly_Buckshot,Shelly,Attack,Buckshot,Fires a wide spread of shells; more shells hit up close.,Long,Normal,
+Shelly_SuperShell,Shelly,Super,Super Shell,Big shotgun blast that knocks enemies back and breaks walls.,Long,,
+Shelly_FastForward,Shelly,Gadget,Fast Forward,Dashes forward and fully reloads her ammo.,,,20
+Shelly_ClayPigeons,Shelly,Gadget,Clay Pigeons,"Next shots focus into a narrower, longer-range spread.",,,18
+Shelly_ShellShock,Shelly,StarPower,Shell Shock,Super shells slow enemies.,,,
+Shelly_BandAid,Shelly,StarPower,Band-Aid,Heals once when health drops low.,,,
+Shelly_DoubleBarrel,Shelly,Hypercharge,Double Barrel,Super Shell is 33% larger.,,,
+Colt_SixShooters,Colt,Attack,Six-Shooters,Fires a straight burst of six bullets at long range.,Long,Fast,
+Colt_BulletStorm,Colt,Super,Bullet Storm,Long burst of bullets that breaks walls.,Very Long,,
+Colt_Speedloader,Colt,Gadget,Speedloader,Fires two quick shots that slow targets.,,,15
+Colt_SilverBullet,Colt,Gadget,Silver Bullet,Next shot is a single powerful bullet that breaks walls.,,,17
+Colt_SlickBoots,Colt,StarPower,Slick Boots,Faster movement.,,,
+Colt_MagnumSpecial,Colt,StarPower,Magnum Special,Longer attack range and faster bullets.,,,
+Colt_DualWielding,Colt,Hypercharge,Dual Wielding,Super is 120% wider.,,,
+Bull_DoubleBarrel,Bull,Attack,Double-Barrel,Short-range shotgun blast that hurts a lot up close.,Normal,Normal,
+Bull_Bulldozer,Bull,Super,Bulldozer,"Charges forward a long distance, breaking walls and knocking enemies back.",Very Long,,
+Bull_TBoneMissile,Bull,Gadget,T-Bone Missile,Throws a projectile at an enemy that deals damage and heals Bull if it hits.,,,18
+Bull_Stomper,Bull,Gadget,Stomper,"Stomps the ground, slowing nearby enemies; already slowed enemies are stunned.",,,20
+Bull_Berserker,Bull,StarPower,Berserker,Reloads much faster when his health is low.,,,
+Bull_ToughGuy,Bull,StarPower,Tough Guy,Gains a shield when his health is low.,,,
+Bull_JawsOfSteel,Bull,Hypercharge,Jaws of Steel,Takes 80% less damage while using Super.,,,
+Brock_Rockets,Brock,Attack,Rockets,Fires a single long-range rocket that explodes in a small area.,Long,Slow,
+Brock_RocketRain,Brock,Super,Rocket Rain,Rains a barrage of rockets over a large area; breaks walls.,Very Long,,
+Brock_RocketLaces,Brock,Gadget,Rocket Laces,"Jumps to a target area, knocking back nearby enemies on take-off and landing.",,,20
+Brock_RocketFuel,Brock,Gadget,Rocket Fuel,Next rocket is a big rocket that destroys walls.,,,22
+Brock_MoreRockets,Brock,StarPower,More Rockets!,Super fires extra rockets.,,,
+Brock_RocketNo4,Brock,StarPower,Rocket No. 4,Can hold four rockets instead of three.,,,
+Brock_RocketBarrage,Brock,Hypercharge,Rocket Barrage,Rockets fired during the Super are cluster bombs.,,,
+ElPrimo_FistsOfFury,ElPrimo,Attack,Fists of Fury,Rapid flurry of punches at very short range.,Short,Very Fast,
+ElPrimo_FlyingElbowDrop,ElPrimo,Super,Flying Elbow Drop,Jumps far and slams down on enemies; breaks walls.,Long,,
+ElPrimo_SuplexSupplement,ElPrimo,Gadget,Suplex Supplement,Grabs the nearest enemy and throws them behind him.,,,14
+ElPrimo_AsteroidBelt,ElPrimo,Gadget,Asteroid Belt,Calls a small meteor down on the nearest enemy.,,,13
+ElPrimo_ElFuego,ElPrimo,StarPower,El Fuego,Super sets enemies on fire.,,,
+ElPrimo_MeteorRush,ElPrimo,StarPower,Meteor Rush,Moves faster after using his Super.,,,
+ElPrimo_GravityLeap,ElPrimo,Hypercharge,Gravity Leap,Super pulls enemies to the landing point.,,,
+Poco_PowerChord,Poco,Attack,Power Chord,Wide sound wave that goes through walls and hits several enemies.,Normal,Normal,
+Poco_Encore,Poco,Super,Encore,Wave of music that heals every ally it touches.,Long,,
+Poco_TuningFork,Poco,Gadget,Tuning Fork,Heals himself and nearby allies over time.,,,20
+Poco_ProtectiveTunes,Poco,Gadget,Protective Tunes,Removes negative effects from nearby allies and makes them immune for 4 seconds.,,,24
+Poco_DaCapo,Poco,StarPower,Da Capo!,Main attack also heals allies.,,,
+Poco_ScreechingSolo,Poco,StarPower,Screeching Solo,Super also damages enemies.,,,
+Poco_MedicsMelody,Poco,Hypercharge,Medic's Melody,Overheal becomes a decaying shield.,,,
+Barley_Undiluted,Barley,Attack,Undiluted,Lobs a bottle over walls that leaves a burning puddle.,Normal,Slow,
+Barley_LastCall,Barley,Super,Last Call,Throws several bottles that cover a big area in flames.,Long,,
+Barley_StickySyrupMixer,Barley,Gadget,Sticky Syrup Mixer,Throws a puddle that slows enemies.,,,18
+Barley_HerbalTonic,Barley,Gadget,Herbal Tonic,Throws a healing potion for allies.,,,17
+Barley_MedicalUse,Barley,StarPower,Medical Use,Heals himself every time he attacks.,,,
+Barley_ExtraNoxious,Barley,StarPower,Extra Noxious,Main attack deals more damage.,,,
+Barley_BottledUpRage,Barley,Hypercharge,Bottled-Up Rage,Super throws extra brews that destroy bushes.,,,
+Jessie_ShockRifle,Jessie,Attack,Shock Rifle,Energy orb that bounces from one enemy to the next.,Long,Normal,
+Jessie_Scrappy,Jessie,Super,Scrappy!,Builds a turret that automatically shoots nearby enemies.,Normal,,
+Jessie_SparkPlug,Jessie,Gadget,Spark Plug,Turret pulses an electric field that slows nearby enemies.,,,15
+Jessie_RecoilSpring,Jessie,Gadget,Recoil Spring,Turret attacks twice as fast for 5 seconds.,,,11
+Jessie_Energize,Jessie,StarPower,Energize,Main attack heals her turret.,,,
+Jessie_Shocky,Jessie,StarPower,Shocky,Turret shots bounce between enemies.,,,
+Jessie_Scrappy20,Jessie,Hypercharge,Scrappy 2.0,Turret has more health and damage.,,,
+Penny_Plunderbuss,Penny,Attack,Plunderbuss,Bag of coins that splashes damage behind the first target hit.,Long,Slow,
+Penny_OldLobber,Penny,Super,Old Lobber,Places a cannon that lobs bombs at enemies over walls.,Normal,,
+Penny_SaltyBarrel,Penny,Gadget,Salty Barrel,Drops a barrel of salt that blocks enemy shots; she can also burst her own gold pouches on it.,,,18
+Penny_TrustySpyglass,Penny,Gadget,Trusty Spyglass,Her cannon fires at every visible enemy in range.,,,15
+Penny_HeavyCoffers,Penny,StarPower,Heavy Coffers,Gold pouches burst in a wider cone after each hit.,,,
+Penny_MasterBlaster,Penny,StarPower,Master Blaster,Cannon shots deal extra damage and knock back nearby enemies on landing.,,,
+Penny_NewLobber,Penny,Hypercharge,New Lobber,Cannon fires two cannonballs at a time.,,,
+Dynamike_ShortFuse,Dynamike,Attack,Short Fuse,Throws two sticks of dynamite over walls.,Normal,Fast,
+Dynamike_BigBarrelOBoom,Dynamike,Super,Big Barrel o' Boom,Throws a big barrel bomb that knocks back enemies and breaks walls.,Long,,
+Dynamike_FidgetSpinner,Dynamike,Gadget,Fidget Spinner,Spins and damages enemies around him.,,,12
+Dynamike_SatchelCharge,Dynamike,Gadget,Satchel Charge,Next dynamite stuns enemies it hits.,,,23
+Dynamike_DynaJump,Dynamike,StarPower,Dyna-Jump,Can jump over walls by blasting his own dynamite.,,,
+Dynamike_Demolition,Dynamike,StarPower,Demolition,Super deals extra damage.,,,
+Dynamike_Boomer,Dynamike,Hypercharge,Boomer,Super bomb spawns smaller bombs.,,,
+Tick_Minimines,Tick,Attack,Minimines,Throws three mines that spread out and explode.,Long,Very Slow,
+Tick_Headfirst,Tick,Super,Headfirst,"Throws his head, which chases enemies and explodes.",Very Long,,
+Tick_MineMania,Tick,Gadget,Mine Mania,Next attack fires extra mines.,,,15
+Tick_LastHurrah,Tick,Gadget,Last Hurrah,"Gains a 50% shield for 1 second, then bursts out and damages nearby enemies.",,,15
+Tick_WellOiled,Tick,StarPower,Well Oiled,Regenerates health much sooner.,,,
+Tick_AutomaTickReload,Tick,StarPower,Automa-Tick Reload,Reloads faster.,,,
+Tick_Headstrong,Tick,Hypercharge,Headstrong,Head leaves mini-mines when it explodes.,,,
+Darryl_DoubleDeuce,Darryl,Attack,Double Deuce,Two shotgun blasts in quick succession.,Normal,Normal,
+Darryl_BarrelRoll,Darryl,Super,Barrel Roll,"Rolls quickly forward, knocking enemies back.",Normal,,
+Darryl_RecoilingRotator,Darryl,Gadget,Recoiling Rotator,Spins and fires bullets all around him.,,,12
+Darryl_TarBarrel,Darryl,Gadget,Tar Barrel,Creates a slowing area around himself for 5 seconds.,,,15
+Darryl_SteelHoops,Darryl,StarPower,Steel Hoops,Takes less damage after using his Super.,,,
+Darryl_RollingReload,Darryl,StarPower,Rolling Reload,Reloads quickly after using his Super.,,,
+Darryl_BarrelOBullets,Darryl,Hypercharge,Barrel o' Bullets,Shotguns fire all around him during Super.,,,
+Piper_Gunbrella,Piper,Attack,Gunbrella,Long-range shot that deals more damage the farther it travels.,Very Long,Very Slow,
+Piper_Poppin,Piper,Super,Poppin',Jumps away and drops bombs where she took off.,Long,,
+Piper_AutoAimer,Piper,Gadget,Auto Aimer,Shoots enemies near her and knocks them back.,,,18
+Piper_HomemadeRecipe,Piper,Gadget,Homemade Recipe,Next shot homes in on enemies.,,,18
+Piper_Ambush,Piper,StarPower,Ambush,More damage when attacking from a bush.,,,
+Piper_SnappySniping,Piper,StarPower,Snappy Sniping,Hitting enemies reloads some ammo.,,,
+Piper_Boppin,Piper,Hypercharge,Boppin',More bombs and terrain destruction on landing.,,,
+Bea_BigSting,Bea,Attack,Big Sting,Long-range shot; a hit makes the next shot supercharged.,Very Long,Very Fast,
+Bea_IronHive,Bea,Super,Iron Hive,Fires a swarm of bees that slows enemies.,Long,,
+Bea_HoneyMolasses,Bea,Gadget,Honey Molasses,Releases a sticky area that slows enemies.,,,20
+Bea_RattledHive,Bea,Gadget,Rattled Hive,Releases bees that hunt nearby enemies.,,,24
+Bea_InstaBeaload,Bea,StarPower,Insta Beaload,Missing a supercharged shot still keeps the charge.,,,
+Bea_Honeycomb,Bea,StarPower,Honeycomb,Gets a 30% shield while her Big Sting is supercharged.,,,
+Bea_ProtectTheQueen,Bea,Hypercharge,Protect The Queen,Super projectiles split into two.,,,
+Frank_HammerHit,Frank,Attack,Hammer Hit,"Slow, wide hammer swing after a short wind-up.",Normal,Very Fast,
+Frank_StunningBlow,Frank,Super,Stunning Blow,Huge hammer slam that stuns enemies and breaks walls.,Normal,,
+Frank_ActiveNoiseCanceling,Frank,Gadget,Active Noise Canceling,"Fires a soundwave and becomes immune to stuns, slows and knockback for a short time.",,,16
+Frank_IrresistibleAttraction,Frank,Gadget,Irresistible Attraction,Pulls enemies in front of him closer.,,,20
+Frank_PowerGrab,Frank,StarPower,Power Grab,Defeating an enemy boosts his damage.,,,
+Frank_Sponge,Frank,StarPower,Sponge,Has more maximum health.,,,
+Frank_SeismicSmash,Frank,Hypercharge,Seismic Smash,Super hits a full circle around him.,,,
+Pam_Scrapstorm,Pam,Attack,Scrapstorm,Sprays a wide burst of scrap metal.,Long,Fast,
+Pam_MamasKiss,Pam,Super,Mama's Kiss,Places a turret that heals allies around it.,Normal,,
+Pam_PulseModulator,Pam,Gadget,Pulse Modulator,Her healing turret sends out an extra healing pulse.,,,12
+Pam_Scrapsucker,Pam,Gadget,Scrapsucker,Next attack removes 25% of enemies' maximum ammo; Pam takes half of it for herself.,,,17
+Pam_MamasHug,Pam,StarPower,Mama's Hug,Main attack heals allies near her.,,,
+Pam_MamasSqueeze,Pam,StarPower,Mama's Squeeze,Healing turret also damages enemies.,,,
+Pam_MamasLove,Pam,Hypercharge,Mama's Love,Turret heals on deploy and overheals allies into a decaying shield.,,,
+Edgar_FightClub,Edgar,Attack,Fight Club,Two quick punches; heals Edgar for part of the damage dealt.,Short,Very Fast,
+Edgar_Vault,Edgar,Super,Vault,Jumps over walls and enemies.,Normal,,
+Edgar_LetsFly,Edgar,Gadget,Let's Fly,Grabs the closest Brawler and jumps behind them.,,,18
+Edgar_Hardcore,Edgar,Gadget,Hardcore,Gains a temporary shield.,,,17
+Edgar_HardLanding,Edgar,StarPower,Hard Landing,Super damages enemies where he lands.,,,
+Edgar_Fisticuffs,Edgar,StarPower,Fisticuffs,Heals more from his attacks.,,,
+Edgar_Outburst,Edgar,Hypercharge,Outburst,Gains Super charge and reload speed after Super.,,,
+Emz_Spray,Emz,Attack,Spray,Wide cloud of hair spray that keeps damaging enemies inside it.,Normal,Slow,
+Emz_CausticCharisma,Emz,Super,Caustic Charisma,Releases a cloud around her that slows and damages enemies.,Short,,
+Emz_Friendzoner,Emz,Gadget,Friendzoner,Pushes nearby enemies away from her.,,,19
+Emz_AcidSpray,Emz,Gadget,Acid Spray,Hair spray that goes through walls.,,,12
+Emz_BadKarma,Emz,StarPower,Bad Karma,Spray damage increases the longer enemies stay in it.,,,
+Emz_Hype,Emz,StarPower,Hype,Heals every second for each enemy inside her Super.,,,
+Emz_OverhypedHaze,Emz,Hypercharge,Overhyped Haze,Pushes enemies to the outer edge of the Super.,,,
+Mortis_ShovelSwing,Mortis,Attack,Shovel Swing,Dashes forward and swings his shovel.,Short,Very Slow,
+Mortis_LifeBlood,Mortis,Super,Life Blood,Swarm of bats that damages enemies and heals Mortis.,Normal,,
+Mortis_ComboSpinner,Mortis,Gadget,Combo Spinner,"Spins his shovel, damaging enemies around him.",,,15
+Mortis_CreatureOfTheNight,Mortis,Gadget,Creature of the Night,Turns into a flock of bats and travels to a target location.,,,24
+Mortis_CreepyHarvest,Mortis,StarPower,Creepy Harvest,Defeated enemies leave life essence that heals him.,,,
+Mortis_CoiledSnake,Mortis,StarPower,Coiled Snake,Charges a longer dash.,,,
+Mortis_BloodBoomerang,Mortis,Hypercharge,Blood Boomerang,Super flies back to Mortis.,,,
+Byron_CarefulDose,Byron,Attack,Careful Dose,Dart that poisons enemies or heals allies over time.,Very Long,Fast,
+Byron_FullTreatment,Byron,Super,Full Treatment,Grenade that heals allies and damages enemies in an area.,Long,,
+Byron_ShotInTheArm,Byron,Gadget,Shot In The Arm,Heals himself over time.,,,17
+Byron_BoosterShots,Byron,Gadget,Booster Shots,"Next attack fires 3 darts instead of one, each a bit weaker.",,,18
+Byron_Malaise,Byron,StarPower,Malaise,Super makes enemies heal less.,,,
+Byron_Injection,Byron,StarPower,Injection,Every 3.5 seconds his next attack pierces through targets.,,,
+Byron_UnstableConcoction,Byron,Hypercharge,Unstable Concoction,Super also fires his main attack in all directions from the point of impact.,,,
+Gene_SmokeBlast,Gene,Attack,Smoke Blast,Magic blast that splits into smaller pieces when it hits.,Normal,Slow,
+Gene_MagicHand,Gene,Super,Magic Hand,Grabs an enemy and pulls them to Gene.,Very Long,,
+Gene_LampBlowout,Gene,Gadget,Lamp Blowout,Pushes nearby enemies away and heals 10% of his max health.,,,20
+Gene_VengefulSpirits,Gene,Gadget,Vengeful Spirits,Fires homing spirits at nearby enemies.,,,20
+Gene_MagicPuffs,Gene,StarPower,Magic Puffs,Heals nearby allies over time.,,,
+Gene_SpiritSlap,Gene,StarPower,Spirit Slap,Magic Hand also damages the enemy it hits.,,,
+Gene_HyperHands,Gene,Hypercharge,Hyper Hands,Super splits into three hands.,,,
+Max_FasterBlaster,Max,Attack,Faster Blaster,Fires four quick shots in a row.,Long,Fast,
+Max_LetsGo,Max,Super,Let's Go!,Makes Max and nearby teammates move and reload faster.,Short,,
+Max_PhaseShifter,Max,Gadget,Phase Shifter,Dashes forward and is immune to enemy damage while dashing.,,,15
+Max_SneakySneakers,Max,Gadget,Sneaky Sneakers,"Throws a lightning bolt, then blinks back to it and heals the damage taken since.",,,24
+Max_SuperCharged,Max,StarPower,Super Charged,Hitting enemies extends the duration of her Super.,,,
+Max_RunNGun,Max,StarPower,Run n' Gun,Reloads faster while moving.,,,
+Max_UnlimitedEnergy,Max,Hypercharge,Unlimited Energy,Gives each teammate an energy drink: more speed and 25% Super charge.,,,
+Sprout_SeedBomb,Sprout,Attack,Seed Bomb,Seed that bounces off walls and explodes.,Normal,Normal,
+Sprout_Hedge,Sprout,Super,Hedge,Grows a temporary wall that blocks enemies and shots.,Normal,,
+Sprout_GardenMulcher,Sprout,Gadget,Garden Mulcher,Consumes a bush to restore health.,,,9
+Sprout_Transplant,Sprout,Gadget,Transplant,Removes his hedge and refunds part of the Super.,,,15
+Sprout_Overgrowth,Sprout,StarPower,Overgrowth,Every 5 seconds the next Seed Bomb explodes in a larger area.,,,
+Sprout_Photosynthesis,Sprout,StarPower,Photosynthesis,Gets a shield that protects him while he is inside a bush.,,,
+Sprout_Thorns,Sprout,Hypercharge,Thorns,Hedge damages nearby enemies.,,,
+Fang_WuShoe,Fang,Attack,Wu-Shoe,Throws a shoe; Fang dashes to the enemy it hits.,Short,Fast,
+Fang_SneakAhead,Fang,Super,Sneak Ahead,Flying kick that chains from enemy to enemy.,Long,,
+Fang_CornFu,Fang,Gadget,Corn-Fu,Fires popcorn kernels all around him.,,,15
+Fang_RoundhouseKick,Fang,Gadget,Roundhouse Kick,Kicks and stuns enemies around him.,,,15
+Fang_FreshKicks,Fang,StarPower,Fresh Kicks,Defeating an enemy with his Super refreshes it.,,,
+Fang_DivineSoles,Fang,StarPower,Divine Soles,Blocks part of the damage from incoming hits once every 3 seconds.,,,
+Fang_DragonKick,Fang,Hypercharge,Dragon Kick,Super goes through walls and drops popcorn.,,,
+Tara_TripleTarot,Tara,Attack,Triple Tarot,Throws three cards that pierce through enemies.,Long,Normal,
+Tara_Gravity,Tara,Super,Gravity,Black hole that pulls enemies together and damages them.,Long,,
+Tara_PsychicEnhancer,Tara,Gadget,Psychic Enhancer,Lets allies see enemies hidden in bushes.,,,20
+Tara_SupportFromBeyond,Tara,Gadget,Support from Beyond,Summons shadow allies that attack enemies.,,,17
+Tara_BlackPortal,Tara,StarPower,Black Portal,Super summons a shadow that fights for her.,,,
+Tara_HealingShade,Tara,StarPower,Healing Shade,Super also heals allies.,,,
+Tara_Supermassive,Tara,Hypercharge,Supermassive,Super has a 20% larger area.,,,
+Spike_NeedleGrenade,Spike,Attack,Needle Grenade,Grenade that explodes into spikes flying outward.,Long,Slow,
+Spike_StickAround,Spike,Super,Stick Around!,Spiky area that slows and damages enemies inside it.,Long,,
+Spike_PoppingPincushion,Spike,Gadget,Popping Pincushion,Shoots spikes in all directions.,,,17
+Spike_LifePlant,Spike,Gadget,Life Plant,Plants a cactus that blocks shots and heals allies when destroyed.,,,20
+Spike_Fertilize,Spike,StarPower,Fertilize,Heals while standing in his Super area.,,,
+Spike_Curveball,Spike,StarPower,Curveball,Spikes curve as they fly.,,,
+Spike_BloomingSeason,Spike,Hypercharge,Blooming Season,Super has a 20% larger area.,,,
+Crow_Switchblade,Crow,Attack,Switchblade,Throws three poisoned daggers.,Long,Normal,
+Crow_Swoop,Crow,Super,Swoop,Long jump that throws daggers on take-off and landing.,Long,,
+Crow_Instapoison,Crow,Gadget,Instapoison,Instantly deals all remaining poison damage to poisoned enemies and gains a shield.,,,15
+Crow_SlowingToxin,Crow,Gadget,Slowing Toxin,"Throws a kunai that damages, slows and poisons the first enemy hit.",,,17
+Crow_ExtraToxic,Crow,StarPower,Extra Toxic,Poisoned enemies deal less damage.,,,
+Crow_CarrionCrow,Crow,StarPower,Carrion Crow,Deals more damage to low-health enemies.,,,
+Crow_UtilityKnives,Crow,Hypercharge,Utility Knives,Knives pierce and return like boomerangs.,,,
+Leon_SpinnerBlades,Leon,Attack,Spinner Blades,Throws four blades that deal more damage up close.,Very Long,Slow,
+Leon_SmokeBomb,Leon,Super,Smoke Bomb,Makes Leon invisible for a few seconds.,Short,,
+Leon_CloneProjector,Leon,Gadget,Clone Projector,Creates a clone to fool enemies.,,,13
+Leon_LollipopDrop,Leon,Gadget,Lollipop Drop,Drops a lollipop that makes allies invisible nearby.,,,20
+Leon_SmokeTrails,Leon,StarPower,Smoke Trails,Moves faster while invisible.,,,
+Leon_Invisiheal,Leon,StarPower,Invisiheal,Heals while invisible.,,,
+Leon_Limbo,Leon,Hypercharge,Limbo,Stays invisible while attacking.,,,
+Sandy_PebbleBlast,Sandy,Attack,Pebble Blast,Sand blast that pierces through enemies.,Normal,Normal,
+Sandy_Sandstorm,Sandy,Super,Sandstorm,Sandstorm that hides allies inside it from enemies.,Long,,
+Sandy_SleepStimulator,Sandy,Gadget,Sleep Stimulator,Falls asleep for 1.5 seconds and fully restores his health.,,,11
+Sandy_SweetDreams,Sandy,Gadget,Sweet Dreams,Next attack puts enemies to sleep.,,,18
+Sandy_RudeSands,Sandy,StarPower,Rude Sands,Sandstorm also damages enemies.,,,
+Sandy_HealingWinds,Sandy,StarPower,Healing Winds,Sandstorm also heals allies.,,,
+Sandy_SwiftWinds,Sandy,Hypercharge,Swift Winds,Allies inside the Sandstorm move 20% faster; the Super also silences enemies briefly.,,,
+Colt_SpeedloaderBuffie,Colt,GadgetBuffie,Speedloader Buffie,Each hit steals 1 ammo from the enemy.,,,
+Colt_SilverBulletBuffie,Colt,GadgetBuffie,Silver Bullet Buffie,Fires a larger bullet that deals more damage.,,,
+Colt_MagnumSpecialBuffie,Colt,StarBuffie,Magnum Special Buffie,More damage to distant targets.,,,
+Colt_SlickBootsBuffie,Colt,StarBuffie,Slick Boots Buffie,Gains movement speed when dealing damage.,,,
+Colt_DualWieldingBuffie,Colt,HyperBuffie,Dual Wielding Buffie,Fires bullets faster during Hypercharge.,,,
+Emz_AcidSprayBuffie,Emz,GadgetBuffie,Acid Spray Buffie,Slows enemies on hit.,,,
+Emz_FriendzonerBuffie,Emz,GadgetBuffie,Friendzoner Buffie,Knocks enemies back farther and briefly stuns them if they hit a wall.,,,
+Emz_BadKarmaBuffie,Emz,StarBuffie,Bad Karma Buffie,Enemies hit by her main attack briefly deal less damage.,,,
+Emz_HypeBuffie,Emz,StarBuffie,Hype Buffie,Brief damage immunity when she activates her Super.,,,
+Emz_OverhypedHazeBuffie,Emz,HyperBuffie,Overhyped Haze Buffie,Her spray also poisons enemies.,,,
+Frank_ActiveNoiseCancelingBuffie,Frank,GadgetBuffie,Active Noise Canceling Buffie,The soundwave also destroys enemy projectiles.,,,
+Frank_IrresistibleAttractionBuffie,Frank,GadgetBuffie,Irresistible Attraction Buffie,Briefly slows enemies it hits.,,,
+Frank_PowerGrabBuffie,Frank,StarBuffie,Power Grab Buffie,Defeating a brawler boosts attack damage and heals him briefly.,,,
+Frank_SpongeBuffie,Frank,StarBuffie,Sponge Buffie,Takes less damage while above 50% health.,,,
+Frank_SeismicSmashBuffie,Frank,HyperBuffie,Seismic Smash Buffie,Main attack speed is maxed while Hypercharged.,,,
+Mortis_ComboSpinnerBuffie,Mortis,GadgetBuffie,Combo Spinner Buffie,Extra damage to low-health enemies.,,,
+Mortis_CreatureOfTheNightBuffie,Mortis,GadgetBuffie,Creature of the Night Buffie,Damages enemies he passes through and heals for that damage.,,,
+Mortis_CoiledSnakeBuffie,Mortis,StarBuffie,Coiled Snake Buffie,Damage reduction during his long dash.,,,
+Mortis_CreepyHarvestBuffie,Mortis,StarBuffie,Creepy Harvest Buffie,Gains stacking extra max health until defeated.,,,
+Mortis_BloodBoomerangBuffie,Mortis,HyperBuffie,Blood Boomerang Buffie,A phantom attack hits the same area after a delay.,,,
+Shelly_FastForwardBuffie,Shelly,GadgetBuffie,Fast Forward Buffie,Takes no damage while dashing.,,,
+Shelly_ClayPigeonsBuffie,Shelly,GadgetBuffie,Clay Pigeons Buffie,"Attacks slow enemies, longer with each hit.",,,
+Shelly_BandAidBuffie,Shelly,StarBuffie,Band-Aid Buffie,Briefly gains movement speed.,,,
+Shelly_ShellShockBuffie,Shelly,StarBuffie,Shell Shock Buffie,Her Super leaves a burning area.,,,
+Shelly_DoubleBarrelBuffie,Shelly,HyperBuffie,Double Barrel Buffie,Much faster main attack projectiles during Hypercharge.,,,
+Spike_LifePlantBuffie,Spike,GadgetBuffie,Life Plant Buffie,"When destroyed, deals area damage and pushes enemies back.",,,
+Spike_PoppingPincushionBuffie,Spike,GadgetBuffie,Popping Pincushion Buffie,Enemies hit by 2 needles are rooted.,,,
+Spike_CurveballBuffie,Spike,StarBuffie,Curveball Buffie,Curving spikes have longer range.,,,
+Spike_FertilizeBuffie,Spike,StarBuffie,Fertilize Buffie,Super projectiles travel faster.,,,
+Spike_BloomingSeasonBuffie,Spike,HyperBuffie,Blooming Season Buffie,Main attack needle grenades detonate twice.,,,
+Crow_InstapoisonBuffie,Crow,GadgetBuffie,Instapoison Buffie,Also refreshes the poison duration.,,,
+Crow_SlowingToxinBuffie,Crow,GadgetBuffie,Slowing Toxin Buffie,The kunai bounces to nearby targets with the same effect.,,,
+Crow_ExtraToxicBuffie,Crow,StarBuffie,Extra Toxic Buffie,Crow deals 5% more damage for each poisoned enemy.,,,
+Crow_CarrionCrowBuffie,Crow,StarBuffie,Carrion Crow Buffie,Poison lasts 1 second longer.,,,
+Crow_UtilityKnivesBuffie,Crow,HyperBuffie,Utility Knives Buffie,"Main attacks also pierce and return, dealing 20% less damage on the way back.",,,
+Leon_CloneProjectorBuffie,Leon,GadgetBuffie,Clone Projector Buffie,Can reactivate the Gadget to swap places with the clone.,,,
+Leon_LollipopDropBuffie,Leon,GadgetBuffie,Lollipop Drop Buffie,Leon and teammates move 15% faster inside the area.,,,
+Leon_SmokeTrailsBuffie,Leon,StarBuffie,Smoke Trails Buffie,The first attack after leaving invisibility deals 15% more damage.,,,
+Leon_InvisihealBuffie,Leon,StarBuffie,Invisiheal Buffie,His Super lasts 1 second longer.,,,
+Leon_LimboBuffie,Leon,HyperBuffie,Limbo Buffie,Main attacks deal at least 75% damage at any distance.,,,
