@@ -1,30 +1,67 @@
-@prefix bs:   <http://fmfi.uniba.sk/brawlstars#> .
-@prefix owl:  <http://www.w3.org/2002/07/owl#> .
-@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix bs: <http://fmfi.uniba.sk/brawlstars#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <http://fmfi.uniba.sk/brawlstars/brawlers_tbox> a owl:Ontology ;
     rdfs:label "Brawl Stars Brawler Schema"@en ;
     rdfs:comment "TBox defining Brawlers, abilities, buffies, effects, classes, and rarities."@en .
 
+# ====================================================================
 # Brawler
+# ====================================================================
 
-bs:Brawler a owl:Class .
+bs:Brawler a owl:Class ;
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+          owl:onProperty bs:hasRarity ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+          owl:onClass bs:BrawlerRarity ] ,
+        [ a owl:Restriction ;
+          owl:onProperty bs:hasBrawlerClass ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+          owl:onClass bs:BrawlerClass ] ,
+        [ a owl:Restriction ;
+          owl:onProperty bs:health ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+          owl:onDataRange xsd:positiveInteger ] ,
+        [ a owl:Restriction ;
+          owl:onProperty bs:movementSpeed ;
+          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+          owl:onDataRange xsd:string ] ,
+        [ a owl:Restriction ;
+          owl:onProperty bs:hasAbility ;
+          owl:someValuesFrom bs:Attack ] ,
+        [ a owl:Restriction ;
+          owl:onProperty bs:hasAbility ;
+          owl:someValuesFrom bs:Super ] ,
+        [ a owl:Restriction ;
+          owl:onProperty bs:hasAbility ;
+          owl:maxQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+          owl:onClass bs:Gadget ] ,
+        [ a owl:Restriction ;
+          owl:onProperty bs:hasAbility ;
+          owl:maxQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+          owl:onClass bs:StarPower ] ,
+        [ a owl:Restriction ;
+          owl:onProperty bs:hasAbility ;
+          owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+          owl:onClass bs:Hypercharge ] .
 
-bs:health a owl:DatatypeProperty ;
+bs:health a owl:DatatypeProperty, owl:FunctionalProperty ;
     rdfs:domain bs:Brawler ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:positiveInteger .
 
-bs:movementSpeed a owl:DatatypeProperty ;
+bs:movementSpeed a owl:DatatypeProperty, owl:FunctionalProperty ;
     rdfs:domain bs:Brawler ;
     rdfs:range xsd:string .
 
-bs:hasBrawlerClass a owl:ObjectProperty ;
+bs:hasBrawlerClass a owl:ObjectProperty, owl:FunctionalProperty ;
     rdfs:domain bs:Brawler ;
     rdfs:range bs:BrawlerClass .
 
-bs:hasRarity a owl:ObjectProperty ;
+bs:hasRarity a owl:ObjectProperty, owl:FunctionalProperty ;
     rdfs:domain bs:Brawler ;
     rdfs:range bs:BrawlerRarity .
 
@@ -32,9 +69,23 @@ bs:hasAbility a owl:ObjectProperty ;
     rdfs:domain bs:Brawler ;
     rdfs:range bs:Ability .
 
+# ====================================================================
 # BrawlerClasses
+# ====================================================================
 
-bs:BrawlerClass a owl:Class .
+bs:BrawlerClass a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:oneOf (
+            bs:Tank
+            bs:Assassin
+            bs:Support
+            bs:Controller
+            bs:DamageDealer
+            bs:Marksman
+            bs:Artillery
+        )
+    ] .
 
 bs:Tank a owl:NamedIndividual , bs:BrawlerClass .
 bs:Assassin a owl:NamedIndividual , bs:BrawlerClass .
@@ -44,9 +95,23 @@ bs:DamageDealer a owl:NamedIndividual , bs:BrawlerClass .
 bs:Marksman a owl:NamedIndividual , bs:BrawlerClass .
 bs:Artillery a owl:NamedIndividual , bs:BrawlerClass .
 
+# ====================================================================
 # Rarities
+# ====================================================================
 
-bs:BrawlerRarity a owl:Class .
+bs:BrawlerRarity a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:oneOf (
+            bs:StartingBrawler
+            bs:Rare
+            bs:SuperRare
+            bs:Epic
+            bs:Mythic
+            bs:Legendary
+            bs:Ultra
+        )
+    ] .
 
 bs:StartingBrawler a owl:NamedIndividual , bs:BrawlerRarity .
 bs:Rare a owl:NamedIndividual , bs:BrawlerRarity .
@@ -56,7 +121,129 @@ bs:Mythic a owl:NamedIndividual , bs:BrawlerRarity .
 bs:Legendary a owl:NamedIndividual , bs:BrawlerRarity .
 bs:Ultra a owl:NamedIndividual , bs:BrawlerRarity .
 
+# ====================================================================
+# Equivalence
+# ====================================================================
+
+# BrawlerRarity
+
+bs:StarterBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasRarity ;
+        owl:hasValue bs:StartingBrawler
+    ] .
+
+bs:RareBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasRarity ;
+        owl:hasValue bs:Rare
+    ] .
+
+bs:SuperRareBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasRarity ;
+        owl:hasValue bs:SuperRare
+    ] .
+
+bs:EpicBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasRarity ;
+        owl:hasValue bs:Epic
+    ] .
+
+bs:MythicBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasRarity ;
+        owl:hasValue bs:Mythic
+    ] .
+
+bs:LegendaryBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasRarity ;
+        owl:hasValue bs:Legendary
+    ] .
+
+bs:UltraBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasRarity ;
+        owl:hasValue bs:Ultra
+    ] .
+
+# BrawlerClass
+
+bs:TankBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasBrawlerClass ;
+        owl:hasValue bs:Tank
+    ] .
+
+bs:AssassinBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasBrawlerClass ;
+        owl:hasValue bs:Assassin
+    ] .
+
+bs:SupportBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasBrawlerClass ;
+        owl:hasValue bs:Support
+    ] .
+
+bs:ControllerBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasBrawlerClass ;
+        owl:hasValue bs:Controller
+    ] .
+
+bs:DamageDealerBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasBrawlerClass ;
+        owl:hasValue bs:DamageDealer
+    ] .
+
+bs:MarksmanBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasBrawlerClass ;
+        owl:hasValue bs:Marksman
+    ] .
+
+bs:ArtilleryBrawler a owl:Class ;
+    rdfs:subClassOf bs:Brawler ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty bs:hasBrawlerClass ;
+        owl:hasValue bs:Artillery
+    ] .
+
+# ====================================================================
 # Abilities
+# ====================================================================
 
 bs:Ability a owl:Class .
 
@@ -66,33 +253,41 @@ bs:Gadget a owl:Class; rdfs:subClassOf bs:Ability .
 bs:StarPower a owl:Class; rdfs:subClassOf bs:Ability .
 bs:Hypercharge a owl:Class; rdfs:subClassOf bs:Ability .
 bs:Buffie a owl:Class; rdfs:subClassOf bs:Ability .
+bs:Gear a owl:Class; rdfs:subClassOf bs:Ability .
+bs:SpecialAbility a owl:Class; rdfs:subClassOf bs:Ability .
 
 bs:GadgetBuffie a owl:Class; rdfs:subClassOf bs:Buffie .
 bs:StarBuffie a owl:Class; rdfs:subClassOf bs:Buffie .
 bs:HyperBuffie a owl:Class; rdfs:subClassOf bs:Buffie .
 
+bs:SuperRareGear a owl:Class ; rdfs:subClassOf bs:Gear .
+bs:EpicGear a owl:Class ; rdfs:subClassOf bs:Gear .
+bs:MythicGear a owl:Class ; rdfs:subClassOf bs:Gear .
+
 bs:hasEffect a owl:ObjectProperty ;
     rdfs:domain bs:Ability ;
     rdfs:range bs:Effect .
 
-bs:range a owl:DatatypeProperty ;
+bs:range a owl:DatatypeProperty, owl:FunctionalProperty ;
     rdfs:domain [
         a owl:Class ;
         owl:unionOf ( bs:Attack bs:Super )
     ] ;
     rdfs:range xsd:string .
 
-bs:reloadSpeed a owl:DatatypeProperty ;
+bs:reloadSpeed a owl:DatatypeProperty, owl:FunctionalProperty ;
     rdfs:domain bs:Attack ;
     rdfs:range xsd:string .
 
-bs:cooldown a owl:DatatypeProperty ;
+bs:cooldown a owl:DatatypeProperty, owl:FunctionalProperty ;
     rdfs:domain bs:Gadget ;
     rdfs:range xsd:integer .
 
+# ====================================================================
 # Effects
+# ====================================================================
 
-bs:Effect a owl:Class . # might be edited later...
+bs:Effect a owl:Class .
 
 bs:DamageEffect a owl:Class ; rdfs:subClassOf bs:Effect .
 bs:HealingEffect a owl:Class ; rdfs:subClassOf bs:Effect .
@@ -100,23 +295,138 @@ bs:ControlEffect a owl:Class ; rdfs:subClassOf bs:Effect .
 bs:BuffEffect a owl:Class ; rdfs:subClassOf bs:Effect .
 bs:DebuffEffect a owl:Class ; rdfs:subClassOf bs:Effect . 
 bs:UtilityEffect a owl:Class ; rdfs:subClassOf bs:Effect .
+bs:MovementEffect a owl:Class ; rdfs:subClassOf bs:Effect .
 
 bs:StunEffect a owl:Class ; rdfs:subClassOf bs:ControlEffect .
 bs:SlowEffect a owl:Class ; rdfs:subClassOf bs:ControlEffect .
 bs:KnockbackEffect a owl:Class ; rdfs:subClassOf bs:ControlEffect .
 bs:HealingReductionEffect a owl:Class ; rdfs:subClassOf bs:DebuffEffect .
 bs:LifestealEffect a owl:Class ; rdfs:subClassOf bs:HealingEffect .
-bs:SheildEffect a owl:Class ; rdfs:subClassOf bs:BuffEffect .
+bs:ShieldEffect a owl:Class ; rdfs:subClassOf bs:BuffEffect .
+bs:SuperLoadEffect a owl:Class ; rdfs:subClassOf bs:BuffEffect .
+bs:AccelerateEffect a owl:Class ; rdfs:subClassOf bs:MovementEffect .
 bs:WallBreakEffect a owl:Class ; rdfs:subClassOf bs:UtilityEffect .
+bs:WaterWalkEffect a owl:Class ; rdfs:subClassOf bs:MovementEffect .
+bs:ObstaclePassingEffect a owl:Class ; rdfs:subClassOf bs:MovementEffect .
+bs:LungeEffect a owl:Class ; rdfs:subClassOf bs:MovementEffect .
 
-bs:effectAmount a owl:DatatypeProperty ;
+bs:effectAmount a owl:DatatypeProperty, owl:FunctionalProperty ;
     rdfs:domain bs:Effect ;
     rdfs:range xsd:integer .
 
-bs:effectPercentage a owl:DatatypeProperty ; 
+bs:effectPercentage a owl:DatatypeProperty, owl:FunctionalProperty ; 
     rdfs:domain bs:Effect ;
     rdfs:range xsd:float .
 
-bs:effectDuration a owl:DatatypeProperty ;
+bs:effectDuration a owl:DatatypeProperty, owl:FunctionalProperty ;
     rdfs:domain bs:Effect ;
     rdfs:range xsd:float .
+
+# ====================================================================
+# Inverses
+# ====================================================================
+
+bs:isAbilityOf a owl:ObjectProperty ;
+    owl:inverseOf bs:hasAbility .
+
+bs:isEffectOf a owl:ObjectProperty ;
+    owl:inverseOf bs:hasEffect .
+
+# ====================================================================
+# Disjointness
+# ====================================================================
+
+# Top-level Brawler module classes
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:Brawler
+        bs:BrawlerRarity
+        bs:BrawlerClass
+        bs:Ability
+        bs:Effect
+    ) .
+
+# Ability subclasses
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:Attack
+        bs:Super
+        bs:Gadget
+        bs:StarPower
+        bs:Hypercharge
+        bs:Buffie
+        bs:Gear
+        bs:SpecialAbility
+    ) .
+
+# Buffie subclasses
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:GadgetBuffie
+        bs:StarBuffie
+        bs:HyperBuffie
+    ) .
+
+# Gear subclasses
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:SuperRareGear
+        bs:EpicGear
+        bs:MythicGear
+    ) .
+
+# Effect top categories
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:DamageEffect
+        bs:HealingEffect
+        bs:ControlEffect
+        bs:BuffEffect
+        bs:DebuffEffect
+        bs:UtilityEffect
+        bs:MovementEffect
+    ) .
+
+# Effect subsubclasses
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:StunEffect
+        bs:SlowEffect
+        bs:KnockbackEffect
+    ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:ShieldEffect
+        bs:SuperLoadEffect
+    ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        bs:AccelerateEffect
+        bs:WaterWalkEffect
+        bs:ObstaclePassingEffect
+        bs:LungeEffect
+    ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers (
+        bs:StartingBrawler
+        bs:Rare
+        bs:SuperRare
+        bs:Epic
+        bs:Mythic
+        bs:Legendary
+        bs:Ultra
+    ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers (
+        bs:Tank
+        bs:Assassin
+        bs:Support
+        bs:Controller
+        bs:DamageDealer
+        bs:Marksman
+        bs:Artillery
+    ) .
