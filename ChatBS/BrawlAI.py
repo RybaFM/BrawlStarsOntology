@@ -18,7 +18,7 @@ class SparqlOutput(BaseModel):
     is_answerable: bool = Field(description = "Set False if the question is outside the Brawl Stars ontology domain.")
     sparql_query: Optional[str] = Field(None, description = "Valid read-only SPARQL SELECT or ASK query using prefix bs: <http://fmfi.uniba.sk/brawlstars#>.")
 
-class ExtractorLLM:
+class BrawlAI:
     def __init__(self, apiKey: str, 
                  schema_ttl: str, entities_str: str, 
                  model_id="gemini-3.1-flash-lite", 
